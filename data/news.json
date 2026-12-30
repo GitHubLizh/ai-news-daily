@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-30T02:31:45.628Z",
+  "generatedAt": "2026-12-30T06:57:45.365Z",
   "timezone": "Asia/Shanghai",
   "count": 2500,
   "days": [
     {
       "day": "2026-12-30",
       "label": "12月30日 · 周三",
-      "count": 29
+      "count": 55
     },
     {
       "day": "2026-12-29",
@@ -36,27 +36,27 @@
     {
       "day": "2026-12-24",
       "label": "12月24日 · 周四",
-      "count": 75
+      "count": 73
     },
     {
       "day": "2026-12-23",
       "label": "12月23日 · 周三",
-      "count": 76
+      "count": 69
     },
     {
       "day": "2026-12-22",
       "label": "12月22日 · 周二",
-      "count": 88
+      "count": 82
     },
     {
       "day": "2026-12-21",
       "label": "12月21日 · 周一",
-      "count": 40
+      "count": 39
     },
     {
       "day": "2026-12-20",
       "label": "12月20日 · 周日",
-      "count": 48
+      "count": 44
     },
     {
       "day": "2026-12-19",
@@ -231,40 +231,40 @@
     {
       "day": "2026-11-15",
       "label": "11月15日 · 周日",
-      "count": 23
+      "count": 17
     }
   ],
   "stats": {
     "categories": [
       {
         "name": "行业动态",
-        "count": 1255
+        "count": 1248
       },
       {
         "name": "模型发布",
-        "count": 566
+        "count": 572
       },
       {
         "name": "产品动态",
-        "count": 434
+        "count": 430
       },
       {
         "name": "研究前沿",
-        "count": 126
+        "count": 128
       },
       {
         "name": "开源工具",
-        "count": 71
+        "count": 72
       },
       {
         "name": "观点方法",
-        "count": 48
+        "count": 50
       }
     ],
     "sources": [
       {
         "name": "IT之家",
-        "count": 1071
+        "count": 1084
       },
       {
         "name": "量子位",
@@ -288,27 +288,27 @@
       },
       {
         "name": "钛媒体",
-        "count": 43
+        "count": 50
       },
       {
         "name": "NVIDIA",
         "count": 39
       },
       {
-        "name": "AWS 机器学习",
-        "count": 20
-      },
-      {
         "name": "Google DeepMind",
         "count": 19
       },
       {
-        "name": "MarkTechPost",
-        "count": 14
+        "name": "Solidot",
+        "count": 10
       },
       {
-        "name": "Solidot",
-        "count": 12
+        "name": "MarkTechPost",
+        "count": 9
+      },
+      {
+        "name": "AWS 机器学习",
+        "count": 7
       },
       {
         "name": "MIT 科技评论",
@@ -316,12 +316,558 @@
       }
     ],
     "languages": {
-      "zh": 1501,
-      "en": 999
+      "zh": 1519,
+      "en": 981
     },
     "estimatedTime": 0
   },
   "items": [
+    {
+      "id": "1d3jx5k",
+      "title": "韩国砸钱力推青年从事 AI 行业：雇主每招一人两年最高可领 5400 万韩元",
+      "url": "https://www.ithome.com/1/049/701.htm",
+      "summary": "IT之家 12 月 30 日消息，据《商业内幕》（Business Insider）当地时间 12 月 30 日报道，韩国为了推动未就业青年进入人工智能（AI）领域工作，正推出一项由政府承担部分薪资的补贴计划。 韩国雇佣劳动部于韩国时间 2026 年 12 月 29 日发布消息称，该部门将为雇佣青年从事 AI 核心岗位的企业发放补贴，每人每月最高 225 万韩元（IT之家注：现汇率约合 11,248 元人民币），按每周 40 小时工作制…",
+      "author": "",
+      "source": "IT之家",
+      "sourceId": "ithome",
+      "home": "https://www.ithome.com",
+      "weight": 1.6,
+      "lang": "zh",
+      "category": "产品动态",
+      "dealType": null,
+      "publishedAt": "2026-12-30T06:45:49.000Z",
+      "publishedTs": 1798613149000,
+      "day": "2026-12-30",
+      "estimate": false,
+      "bulk": false,
+      "alsoIn": [],
+      "hot": 72
+    },
+    {
+      "id": "1247by2",
+      "title": "Sand.ai 发布视频模型 MAGI-2.5：参考素材从 20 增至 70 个，价格不变",
+      "url": "https://www.ithome.com/1/049/695.htm",
+      "summary": "IT之家 12 月 30 日消息，三呆科技 Sand.ai 今日发布 MAGI-2.5 视频生成模型。 官方表示，相比 MAGI-2，MAGI-2.5 的画面更加稳定，人物皮肤更加细腻真实，声音的层次和质感也有了显著提升；进一步提升了模型对复杂指令的遵循能力，使其更加适合 Agent 调用。 IT之家获悉，MAGI-2.5 单次生成可使用的参考素材数量由原来的 20 个增加到 70 个： 参考图片最多 50 张。 参考视频最多 10 段…",
+      "author": "",
+      "source": "IT之家",
+      "sourceId": "ithome",
+      "home": "https://www.ithome.com",
+      "weight": 1.6,
+      "lang": "zh",
+      "category": "模型发布",
+      "dealType": null,
+      "publishedAt": "2026-12-30T06:38:49.000Z",
+      "publishedTs": 1798612729000,
+      "day": "2026-12-30",
+      "estimate": false,
+      "bulk": false,
+      "alsoIn": [],
+      "hot": 72
+    },
+    {
+      "id": "1smyl5i",
+      "title": "对Anthropic安全员Tao Lin的末日预言，先别太当真",
+      "url": "https://www.tmtpost.com/8257638.html",
+      "summary": "Anthropic 安全研究员 Tao Lin 一段 62 分钟访谈，被剪成 9 分钟片段后，引发上百万次围观。",
+      "author": "AI价值官",
+      "source": "钛媒体",
+      "sourceId": "tmtpost",
+      "home": "https://www.tmtpost.com",
+      "weight": 1.5,
+      "lang": "zh",
+      "category": "研究前沿",
+      "dealType": null,
+      "publishedAt": "2026-12-30T06:35:40.000Z",
+      "publishedTs": 1798612540000,
+      "day": "2026-12-30",
+      "estimate": false,
+      "bulk": false,
+      "alsoIn": [],
+      "hot": 64
+    },
+    {
+      "id": "0vcs7n3",
+      "title": "Anthropic的野望，与L5的逻辑不自洽",
+      "url": "https://www.tmtpost.com/8257543.html",
+      "summary": "当卖铲子的人终于忍不住亲自下矿，他采矿的每一铲，都在替自己挖空“只卖铲子”时那块最稳的地基。",
+      "author": "医曜",
+      "source": "钛媒体",
+      "sourceId": "tmtpost",
+      "home": "https://www.tmtpost.com",
+      "weight": 1.5,
+      "lang": "zh",
+      "category": "行业动态",
+      "dealType": null,
+      "publishedAt": "2026-12-30T06:33:04.000Z",
+      "publishedTs": 1798612384000,
+      "day": "2026-12-30",
+      "estimate": false,
+      "bulk": false,
+      "alsoIn": [],
+      "hot": 64
+    },
+    {
+      "id": "0oa2el9",
+      "title": "全球最大对冲基金桥水创始人达利欧警告 AI 就像“新物种”，担忧人类会被取代",
+      "url": "https://www.ithome.com/1/049/690.htm",
+      "summary": "IT之家 12 月 30 日消息，即将迈入 2027 年，亿万富翁、全球最大对冲基金桥水基金创始人瑞 · 达利欧对 AI 的疑虑又深了几分。在他看来，AI 就像一种有着自己思想的生物。 当地时间 28 日，达利欧在 Substack 发表年末随笔，从精神信仰、善恶的本质一路谈到全人类的福祉。贯穿全文的核心话题，是他对 AI 日渐加深的疑虑。 在达利欧看来，AI 是一种智慧生物，很容易就能取代人类。“在我看来，AI 似乎有了自己的思想。换…",
+      "author": "",
+      "source": "IT之家",
+      "sourceId": "ithome",
+      "home": "https://www.ithome.com",
+      "weight": 1.6,
+      "lang": "zh",
+      "category": "行业动态",
+      "dealType": null,
+      "publishedAt": "2026-12-30T06:28:51.000Z",
+      "publishedTs": 1798612131000,
+      "day": "2026-12-30",
+      "estimate": false,
+      "bulk": false,
+      "alsoIn": [],
+      "hot": 65
+    },
+    {
+      "id": "0ss4wjr",
+      "title": "魅族 AI 小方块核心配置曝光：工程版搭载紫光展锐 8 核 5G 处理器、后置 5000 万像素镜头",
+      "url": "https://www.ithome.com/1/049/689.htm",
+      "summary": "IT之家 12 月 30 日消息，博主 @数码闲聊站 今日发文，爆料了“打赢复活赛”的魅族 AI 小方块核心配置信息。 4 英寸 1200*1080p 120Hz OLED，四等边小方屏，工程版是紫光展锐 8 核 5G 处理器 + 8GB 内存 + 额定 2450mAh + 33W 快充头，前置 8Mp，后置 50Mp，聚碳酸酯机身，重量 99g，FlymeAIOS。 据IT之家了解，魅族 AI 小方块的定位是“手机之外的第二随身设备”…",
+      "author": "",
+      "source": "IT之家",
+      "sourceId": "ithome",
+      "home": "https://www.ithome.com",
+      "weight": 1.6,
+      "lang": "zh",
+      "category": "行业动态",
+      "dealType": null,
+      "publishedAt": "2026-12-30T06:25:59.000Z",
+      "publishedTs": 1798611959000,
+      "day": "2026-12-30",
+      "estimate": false,
+      "bulk": false,
+      "alsoIn": [],
+      "hot": 65
+    },
+    {
+      "id": "0dpla5m",
+      "title": "Anthropic 遭全球开发者社区抵制，约 1.8 万个 GitHub 代码库采用 MITNC 许可",
+      "url": "https://www.ithome.com/1/049/686.htm",
+      "summary": "IT之家 12 月 30 日消息，根据追踪网站 MITNC.fyi 统计，截至IT之家今天（12 月 29 日）发稿前，全球共有 17,908 个 GitHub 公开代码仓库采用 MITNC 许可协议，加入抵制美国 AI 公司 Anthropic 阵营。 MITNC（MIT + NO CLAUDE）许可协议由克罗地亚软件公司 The Shop 于 2026 年 12 月 19 日发起，是以 MIT 许可证为基础的许可协议，只限制 Ant…",
+      "author": "",
+      "source": "IT之家",
+      "sourceId": "ithome",
+      "home": "https://www.ithome.com",
+      "weight": 1.6,
+      "lang": "zh",
+      "category": "开源工具",
+      "dealType": null,
+      "publishedAt": "2026-12-30T06:20:24.000Z",
+      "publishedTs": 1798611624000,
+      "day": "2026-12-30",
+      "estimate": false,
+      "bulk": false,
+      "alsoIn": [],
+      "hot": 65
+    },
+    {
+      "id": "18ak26j",
+      "title": "国内首个“真实场景开箱即用”的具身模型：小米发布 Xiaomi-Robotics-2，汽车产线连续打工 20 小时，还能自己叠衣服",
+      "url": "https://www.ithome.com/1/049/685.htm",
+      "summary": "IT之家 12 月 30 日消息，小米官方今日官宣发布国内首个“真实场景开箱即用”的具身模型 Xiaomi-Robotics-2。 Xiaomi-Robotics-2 宣称在开放场景开箱即用、复杂新任务低成本适配以及真实场景长时间自主作业三个方面实现了重要突破。 一个模型，一套权重，200+ 开放任务 在训练中从未见过的环境里，仅凭自然语言指令，Xiaomi-Robotics-2 就能完成超过 200 个开放任务，涵盖柔性物体操作、铰链…",
+      "author": "",
+      "source": "IT之家",
+      "sourceId": "ithome",
+      "home": "https://www.ithome.com",
+      "weight": 1.6,
+      "lang": "zh",
+      "category": "模型发布",
+      "dealType": null,
+      "publishedAt": "2026-12-30T06:18:54.000Z",
+      "publishedTs": 1798611534000,
+      "day": "2026-12-30",
+      "estimate": false,
+      "bulk": false,
+      "alsoIn": [],
+      "hot": 84
+    },
+    {
+      "id": "0p4rhqi",
+      "title": "《明日方舟：终末地》官宣联名款英伟达 GeForce RTX 5070 显卡",
+      "url": "https://www.ithome.com/1/049/677.htm",
+      "summary": "IT之家 12 月 30 日消息，这款《明日方舟：终末地》官方在昨日举行的 1 周年庆典暨 2.0 版本前瞻特别节目上宣布，与 NVIDIA（英伟达）及其合作伙伴们携手打造的联名定制 GeForce RTX 5070 显卡即将上线。 考虑到“们”这一表述，未来将推出的联名产品似乎将至少有 2 款。 IT之家注意到，英伟达 AIC 影驰与耕升此前在今年 7 月的 BW2026 上曾展出过分别以“管理员”和“佩丽卡”为设计主题的《明日方舟…",
+      "author": "",
+      "source": "IT之家",
+      "sourceId": "ithome",
+      "home": "https://www.ithome.com",
+      "weight": 1.6,
+      "lang": "zh",
+      "category": "产品动态",
+      "dealType": null,
+      "publishedAt": "2026-12-30T05:48:35.000Z",
+      "publishedTs": 1798609715000,
+      "day": "2026-12-30",
+      "estimate": false,
+      "bulk": false,
+      "alsoIn": [],
+      "hot": 71
+    },
+    {
+      "id": "0mxpmem",
+      "title": "韩国出台公共机构 AI 智能体来电接听指南：AI 辱骂或反复来电时，客服有权挂断",
+      "url": "https://www.ithome.com/1/049/673.htm",
+      "summary": "IT之家 12 月 30 日消息，据韩媒 Etnews 今天报道，韩国政府现已制定一份紧急指南，旨在应对 AI 智能体向公共机构拨打电话的情况。该指南将保障客户人员的权益，赋予他们部分情况下自主决定是否挂断电话的权利。 据报道，该指南由韩国科学技术信息通信部、行政安全部、个人信息保护委员会等部门制定，希望缓解 AI 智能体使用量激增，导致政府等机构客服工作量激增。今年 12 月，韩国主流个人 AI 智能体服务的周活跃用户数达到约 117…",
+      "author": "",
+      "source": "IT之家",
+      "sourceId": "ithome",
+      "home": "https://www.ithome.com",
+      "weight": 1.6,
+      "lang": "zh",
+      "category": "产品动态",
+      "dealType": null,
+      "publishedAt": "2026-12-30T05:38:00.000Z",
+      "publishedTs": 1798609080000,
+      "day": "2026-12-30",
+      "estimate": false,
+      "bulk": false,
+      "alsoIn": [],
+      "hot": 64
+    },
+    {
+      "id": "05vtmgf",
+      "title": "169 元起：小米无线领夹麦克风 1 月 4 日开启众筹，主打轻巧机身、三挡 AI 降噪",
+      "url": "https://www.ithome.com/1/049/670.htm",
+      "summary": "IT之家 12 月 30 日消息，小米无线领夹麦克风现已在有品平台上架，1 月 4 日开启众筹，该产品主打轻巧机身、三挡 AI 降噪，售价 169 元（一发一收）起。 据介绍，这款产品采用 AI 降噪算法，可有效区分人声和环境噪音，过滤 20-100Hz 低频噪音，录制清晰的人声。发射器重量不到 10g，采用小巧的机身设计，佩戴几乎无感。 同时，这款产品支持领夹固定、磁吸片固定、挂绳孔固定等多种固定方式，发射器控制按键采用独立分区设计…",
+      "author": "",
+      "source": "IT之家",
+      "sourceId": "ithome",
+      "home": "https://www.ithome.com",
+      "weight": 1.6,
+      "lang": "zh",
+      "category": "研究前沿",
+      "dealType": null,
+      "publishedAt": "2026-12-30T05:25:04.000Z",
+      "publishedTs": 1798608304000,
+      "day": "2026-12-30",
+      "estimate": false,
+      "bulk": false,
+      "alsoIn": [],
+      "hot": 64
+    },
+    {
+      "id": "1iafuvl",
+      "title": "16GB 内存就能跑：Unsloth 量化阿里 Qwen4 AI 大模型，单张 RTX 5090 每秒狂飙 450 词元",
+      "url": "https://www.ithome.com/1/049/661.htm",
+      "summary": "IT之家 12 月 30 日消息，科技媒体 Wccftech 昨日（12 月 29 日）发布博文，报道称 Unsloth 发布了新的 Dynamic v3.5（UD3.5）量化算法，并首发应用于 Qwen4-35B-A3B 的 GGUF 本地模型，16GB 内存设备也能本地跑通。 IT之家注：官方推文显示为 16GB RAM，在官方支持文档中并未明确说明是内存还是显存，这里以推文的 RAM 内存翻译。 相比较其它量化方案，UD3.5 的…",
+      "author": "",
+      "source": "IT之家",
+      "sourceId": "ithome",
+      "home": "https://www.ithome.com",
+      "weight": 1.6,
+      "lang": "zh",
+      "category": "模型发布",
+      "dealType": null,
+      "publishedAt": "2026-12-30T04:57:54.000Z",
+      "publishedTs": 1798606674000,
+      "day": "2026-12-30",
+      "estimate": false,
+      "bulk": false,
+      "alsoIn": [],
+      "hot": 70
+    },
+    {
+      "id": "1vlkz0v",
+      "title": "用自研真武 810 练出世界最强音：阿里 Qwen-Audio-4-TTS 模型登顶权威 AI 榜单双第一",
+      "url": "https://www.ithome.com/1/049/656.htm",
+      "summary": "IT之家 12 月 30 日消息，阿里巴巴今天（12 月 30 日）发布新一代 Qwen-Audio-4 系列语音模型，涵盖实时交互（Live）、语音合成（TTS）和语音识别（ASR），部分后训练在阿里自研的平头哥真武 AI 芯片上完成。 费用方面，三款模型均已通过千问 AI 平台提供 API 服务，其中 Live 模型每分钟低至 0.18 元。 Qwen-Audio-4-Live 是原生全双工实时语音模型，可以“边听边说、边聊边办”…",
+      "author": "",
+      "source": "IT之家",
+      "sourceId": "ithome",
+      "home": "https://www.ithome.com",
+      "weight": 1.6,
+      "lang": "zh",
+      "category": "模型发布",
+      "dealType": null,
+      "publishedAt": "2026-12-30T04:20:19.000Z",
+      "publishedTs": 1798604419000,
+      "day": "2026-12-30",
+      "estimate": false,
+      "bulk": false,
+      "alsoIn": [],
+      "hot": 75
+    },
+    {
+      "id": "1gp15mm",
+      "title": "继 AMD、英伟达后曝英特尔也会频繁写入 SSD：可选遥测软件实测单日可达 11.5GB",
+      "url": "https://www.ithome.com/1/049/646.htm",
+      "summary": "IT之家 12 月 30 日消息，继 AMD Radeon 驱动、英伟达 GeForce 驱动甚至 NVIDIA App 游戏内覆盖功能接连被曝 SSD 写入量过大后，英特尔也遇到了类似质疑。有用户发现，英特尔供用户自愿参加的计算改进计划（CIP）会在后台写入数 GB 数据，其中大部分写入本可避免。 当地时间 29 日，据外媒 Wccftech 报道，正在开发开源 SSD 写入监测工具 WearWarden 的 Reddit 用户 R8…",
+      "author": "",
+      "source": "IT之家",
+      "sourceId": "ithome",
+      "home": "https://www.ithome.com",
+      "weight": 1.6,
+      "lang": "zh",
+      "category": "开源工具",
+      "dealType": null,
+      "publishedAt": "2026-12-30T03:56:44.000Z",
+      "publishedTs": 1798603004000,
+      "day": "2026-12-30",
+      "estimate": false,
+      "bulk": false,
+      "alsoIn": [],
+      "hot": 68
+    },
+    {
+      "id": "09jbdym",
+      "title": "原力灵机临界点签约共研，回应大模型冲击",
+      "url": "https://www.tmtpost.com/8257564.html",
+      "summary": "12月29日的签约仪式后，两位创始人用30多分钟回答了同一个问题，通用大模型冲到面前之后，模型加灵巧手的组合还剩多少空间。",
+      "author": "科技异端",
+      "source": "钛媒体",
+      "sourceId": "tmtpost",
+      "home": "https://www.tmtpost.com",
+      "weight": 1.5,
+      "lang": "zh",
+      "category": "模型发布",
+      "dealType": null,
+      "publishedAt": "2026-12-30T03:56:26.000Z",
+      "publishedTs": 1798602986000,
+      "day": "2026-12-30",
+      "estimate": false,
+      "bulk": false,
+      "alsoIn": [],
+      "hot": 61
+    },
+    {
+      "id": "1s6ttfc",
+      "title": "Counterpoint：2035 年全球物理 AI 设备出货量将超 3500 万台",
+      "url": "https://www.ithome.com/1/049/598.htm",
+      "summary": "IT之家 12 月 30 日消息，CES 2027 即将开幕，物理 AI 预计将成为本届展会的核心焦点。随着人形机器人与自动驾驶技术逐步从概念演示走向商业落地，相关产业链也在持续扩张。 据 Counterpoint Research 物理 AI 研究数据，全球物理 AI 设备出货量预计将从 2025 年的 280 万台增长至 2035 年的 3500 万台以上，年复合增长率达 29%。当前，无人机、工业机器人与服务机器人占据市场出货量的…",
+      "author": "",
+      "source": "IT之家",
+      "sourceId": "ithome",
+      "home": "https://www.ithome.com",
+      "weight": 1.6,
+      "lang": "zh",
+      "category": "研究前沿",
+      "dealType": null,
+      "publishedAt": "2026-12-30T03:42:49.000Z",
+      "publishedTs": 1798602169000,
+      "day": "2026-12-30",
+      "estimate": false,
+      "bulk": false,
+      "alsoIn": [],
+      "hot": 62
+    },
+    {
+      "id": "0z00z4c",
+      "title": "deepin 27 正式版发布：时尚任务栏回归，小 U 同学升级桌面级 AI 能力",
+      "url": "https://www.ithome.com/1/049/594.htm",
+      "summary": "IT之家 12 月 30 日消息，deepin 27 正式版今日发布，该版本回归三段式悬浮“时尚模式”任务栏、将内置 AI 助手“小 U 同学”升级为桌面级 Agent 形态，同时带来离线语音输入、截图表格识别等能力，系统底层覆盖 X86_64、ARM64、Loong64、RISC-V 64 四大架构。 IT之家附官方发布说明链接（https://www.deepin.org.cn/2026/12/30/deepin-27.0.0-re…",
+      "author": "",
+      "source": "IT之家",
+      "sourceId": "ithome",
+      "home": "https://www.ithome.com",
+      "weight": 1.6,
+      "lang": "zh",
+      "category": "产品动态",
+      "dealType": null,
+      "publishedAt": "2026-12-30T03:40:44.000Z",
+      "publishedTs": 1798602044000,
+      "day": "2026-12-30",
+      "estimate": false,
+      "bulk": false,
+      "alsoIn": [],
+      "hot": 68
+    },
+    {
+      "id": "0u0rwd3",
+      "title": "甲骨文拟向博通借款 157 亿美元，采购 OpenAI 定制芯片 Jalapeño",
+      "url": "https://www.ithome.com/1/049/591.htm",
+      "summary": "IT之家 12 月 30 日消息，据 The Information 今日报道，知情人士透露，甲骨文已安排向博通借款至多 157 亿美元（IT之家注：现汇率约合 1,049.11 亿元人民币），用于采购 OpenAI 定制数据中心芯片 Jalapeño。 据报道，甲骨文或将直接拥有该批芯片并出租给 OpenAI，总采购金额可能超过上述贷款规模。 此外，甲骨文与英伟达曾就为 OpenAI 融资采购额外芯片进行单独磋商，但双方在融资结构上存…",
+      "author": "",
+      "source": "IT之家",
+      "sourceId": "ithome",
+      "home": "https://www.ithome.com",
+      "weight": 1.6,
+      "lang": "zh",
+      "category": "行业动态",
+      "dealType": null,
+      "publishedAt": "2026-12-30T03:37:55.000Z",
+      "publishedTs": 1798601875000,
+      "day": "2026-12-30",
+      "estimate": false,
+      "bulk": false,
+      "alsoIn": [],
+      "hot": 68
+    },
+    {
+      "id": "1bfd9i9",
+      "title": "中国支付清算协会回应“黑客借 AI 攻击银企直连账户”：仅企业端财务系统遭零星攻击",
+      "url": "https://www.ithome.com/1/049/579.htm",
+      "summary": "IT之家 12 月 30 日消息，据央视新闻今天（30 日）上午报道，近日“黑客借助 AI 攻击多家银企直连账户”引发关注，对此，中国支付清算协会表示，初步核实，目前主要是与银行机构和支付机构直连的企业端的财务系统遭到零星攻击。支付机构未接入企业与银行机构间的直连付款通道。 近期，中国支付清算协会将向银行机构和支付机构提示风险、通报有关情况，督促银行机构和支付机构把安全摆在更加重要的位置，全面排查风险隐患，强化异常交易监测，及时采取风险…",
+      "author": "",
+      "source": "IT之家",
+      "sourceId": "ithome",
+      "home": "https://www.ithome.com",
+      "weight": 1.6,
+      "lang": "zh",
+      "category": "观点方法",
+      "dealType": null,
+      "publishedAt": "2026-12-30T03:34:12.000Z",
+      "publishedTs": 1798601652000,
+      "day": "2026-12-30",
+      "estimate": false,
+      "bulk": false,
+      "alsoIn": [],
+      "hot": 68
+    },
+    {
+      "id": "1rxgj19",
+      "title": "实验室排错能力反超 Claude Opus 5.5：月之暗面发布 Kimi 生命科学套件，用 AI 帮科学家破局研发",
+      "url": "https://www.ithome.com/1/049/575.htm",
+      "summary": "IT之家 12 月 30 日消息，月之暗面今天（12 月 30 日）发布“Kimi 生命科学”套件，已在 Kimi Work 和 Kimi.com 同步上线。 该套件集成约 20 个专业科研技能，并连接 10 余个生物医学数据库，涵盖 PubMed、Open Targets、ChEMBL、UniProt 等。它可由 Kimi 按研究任务自动调用，支持靶点评估、组学分析、蛋白质设计、科研绘图与论文撰写。 月之暗面在介绍中引用行业数据称，一…",
+      "author": "",
+      "source": "IT之家",
+      "sourceId": "ithome",
+      "home": "https://www.ithome.com",
+      "weight": 1.6,
+      "lang": "zh",
+      "category": "研究前沿",
+      "dealType": null,
+      "publishedAt": "2026-12-30T03:28:49.000Z",
+      "publishedTs": 1798601329000,
+      "day": "2026-12-30",
+      "estimate": false,
+      "bulk": false,
+      "alsoIn": [],
+      "hot": 74
+    },
+    {
+      "id": "08lvpwv",
+      "title": "Gemini 代码被盗和 AI 监管加码致美股科技股承压，标普 500 现“死亡交叉”",
+      "url": "https://www.ithome.com/1/049/568.htm",
+      "summary": "IT之家 12 月 30 日消息，彭博社昨日（12 月 29 日）发布博文，受谷歌 Gemini 两款模型代码遭窃影响，叠加美国可能加强 AI 监管等消息，美股周二下跌，债券收益率上升。 Alphabet 领跌大型科技股，芯片股同步走弱，市场担心 AI 热潮可能放缓。截至纽约时间下午 1 点 48 分，标普 500 指数下跌 0.5%，纳斯达克 100 指数下跌 0.6%，道琼斯工业平均指数下跌 0.2%。 标普 500 指数的 50…",
+      "author": "",
+      "source": "IT之家",
+      "sourceId": "ithome",
+      "home": "https://www.ithome.com",
+      "weight": 1.6,
+      "lang": "zh",
+      "category": "行业动态",
+      "dealType": null,
+      "publishedAt": "2026-12-30T03:09:48.000Z",
+      "publishedTs": 1798600188000,
+      "day": "2026-12-30",
+      "estimate": false,
+      "bulk": false,
+      "alsoIn": [],
+      "hot": 67
+    },
+    {
+      "id": "15a5qip",
+      "title": "黄仁勋复职一个月，英伟达开始遭遇退单",
+      "url": "https://www.tmtpost.com/8257237.html",
+      "summary": "（本文作者为 字母AI，钛媒体经授权发布） 文 | 字母AI 黄仁勋复职一个月，英伟达在AI芯片市场的“统治力”似乎正在松动。 尽管英伟达的芯片依然供不应求，但媒体爆料称，过去几个月，英伟达部分经销商接到的退单变多了。 与此同时，英伟达的两大客户之间，正在做一笔大生意。 谷歌预计，明年自研AI芯片的产量就能与英伟达大致持平。而谷歌与黑石合资成立的算力公司Crux AI，明年可供出租的TPU算力，光是Meta一家就要租走大半。 一位经常与…",
+      "author": "字母AI",
+      "source": "钛媒体",
+      "sourceId": "tmtpost",
+      "home": "https://www.tmtpost.com",
+      "weight": 1.5,
+      "lang": "zh",
+      "category": "行业动态",
+      "dealType": null,
+      "publishedAt": "2026-12-30T02:51:00.000Z",
+      "publishedTs": 1798599060000,
+      "day": "2026-12-30",
+      "estimate": false,
+      "bulk": false,
+      "alsoIn": [],
+      "hot": 66
+    },
+    {
+      "id": "0uulawj",
+      "title": "Anthropic，“毁书”、“围城”",
+      "url": "https://www.tmtpost.com/8257028.html",
+      "summary": "（本文作者为 唐辰同学，钛媒体经授权发布） 文｜唐辰同学 全世界反Anthropic者联合起来。 我的朋友“数字力场”佘老师如此评价这家做出Claude的公司。他还说，Anthropic（下称“A社”）在掌舵者达里奥·阿莫迪带领下，“癫非癫，非常癫”，“剧情要放到红果里，妥妥的就是一部《我不装了，疯批得罪全世界》”。 我补了一下背景，他说的“剧情”包括但不限于封号。还有一边训练全球最强的模型之一，一边公开警示AI可能带来灾难性后果，还拦…",
+      "author": "唐辰同学",
+      "source": "钛媒体",
+      "sourceId": "tmtpost",
+      "home": "https://www.tmtpost.com",
+      "weight": 1.5,
+      "lang": "zh",
+      "category": "模型发布",
+      "dealType": null,
+      "publishedAt": "2026-12-30T02:48:52.000Z",
+      "publishedTs": 1798598932000,
+      "day": "2026-12-30",
+      "estimate": false,
+      "bulk": false,
+      "alsoIn": [],
+      "hot": 66
+    },
+    {
+      "id": "0b0mxgi",
+      "title": "都说AI抢了人类工作，为什么今年韩国出生了45年最多的小孩？",
+      "url": "https://www.tmtpost.com/8257014.html",
+      "summary": "（本文作者为 针尖，钛媒体经授权发布） 文 | 针尖 东亚出生率考试，多年垫底的国家，在2026年摘掉了倒数第一的帽子。 2026年12月23日，韩国国家数据处公布最新生育数据：2026年10月，全国出生人口 24417 人，同比增长 11%，连续 28 个月上升；前十个月累计 24.3 万人，同比增长 13.9%，创 1981 年有统计以来的最高纪录。 当全球都笼罩在AI 替代的焦虑里，生育率扰动的时刻，为什么偏偏是韩国，率先走出了低…",
+      "author": "针尖",
+      "source": "钛媒体",
+      "sourceId": "tmtpost",
+      "home": "https://www.tmtpost.com",
+      "weight": 1.5,
+      "lang": "zh",
+      "category": "观点方法",
+      "dealType": null,
+      "publishedAt": "2026-12-30T02:47:38.000Z",
+      "publishedTs": 1798598858000,
+      "day": "2026-12-30",
+      "estimate": false,
+      "bulk": false,
+      "alsoIn": [],
+      "hot": 66
+    },
+    {
+      "id": "0hp20f3",
+      "title": "模型采购造假，挤满亏惨的企业老板",
+      "url": "https://www.tmtpost.com/8257200.html",
+      "summary": "（本文作者为 木禾商业财经，钛媒体经授权发布） 文 | 木禾商业财经，作者 I 龚正，编辑 I 杨晶 中国企业开展业务，已离不开AI智能。离了它，AI短剧拍不了，游戏画面做不了，甚至连做个PPT，也要回归手工时代。如今，模型以及对应的Token采购，已成许多企业的日常成本，也是一项新质生产力。 但也就是这个领域，成了造假高发地。企业从中间供应商那里高价采购的是DeepSeek，实际用到的可能是低阶版本，或者压根不是DeepSeek，而采…",
+      "author": "木禾商业财经",
+      "source": "钛媒体",
+      "sourceId": "tmtpost",
+      "home": "https://www.tmtpost.com",
+      "weight": 1.5,
+      "lang": "zh",
+      "category": "模型发布",
+      "dealType": null,
+      "publishedAt": "2026-12-30T02:38:38.000Z",
+      "publishedTs": 1798598318000,
+      "day": "2026-12-30",
+      "estimate": false,
+      "bulk": false,
+      "alsoIn": [],
+      "hot": 66
+    },
+    {
+      "id": "1yjlj8z",
+      "title": "25 年苹果资深开发者哀叹：GPT-6 等 AI 正瓦解传统软件护城河，明年恐不再手敲代码",
+      "url": "https://www.ithome.com/1/049/498.htm",
+      "summary": "IT之家 12 月 30 日消息，苹果开发者史蒂文 · 特劳顿-史密斯（Steve Troughton-Smith）于 12 月 24 日发布《一个时代的终结》文章，称 AI 冲击传统软件行业，“软件时代”正走向终结。 IT之家查询公开资料，史密斯是来自爱尔兰的独立苹果平台开发者，有超过 25 年的开发经验，在苹果开发者圈很有名，经常挖掘和分享系统内部，提前披露苹果在开发的功能，积累了大量的声望，Business Insider 称他是…",
+      "author": "",
+      "source": "IT之家",
+      "sourceId": "ithome",
+      "home": "https://www.ithome.com",
+      "weight": 1.6,
+      "lang": "zh",
+      "category": "模型发布",
+      "dealType": null,
+      "publishedAt": "2026-12-30T02:36:33.000Z",
+      "publishedTs": 1798598193000,
+      "day": "2026-12-30",
+      "estimate": false,
+      "bulk": false,
+      "alsoIn": [],
+      "hot": 67
+    },
     {
       "id": "04f9re6",
       "title": "微软新研究让 AI 学会自己“招兵买马”，147 个智能体狂肝 3 小时写赢世界冠军方案",
@@ -341,7 +887,7 @@
       "estimate": false,
       "bulk": false,
       "alsoIn": [],
-      "hot": 72
+      "hot": 66
     },
     {
       "id": "0g1cnz8",
@@ -362,7 +908,7 @@
       "estimate": false,
       "bulk": false,
       "alsoIn": [],
-      "hot": 77
+      "hot": 71
     },
     {
       "id": "1sqnb0n",
@@ -383,7 +929,7 @@
       "estimate": false,
       "bulk": false,
       "alsoIn": [],
-      "hot": 71
+      "hot": 65
     },
     {
       "id": "1hm01yd",
@@ -404,7 +950,7 @@
       "estimate": false,
       "bulk": false,
       "alsoIn": [],
-      "hot": 70
+      "hot": 65
     },
     {
       "id": "16hpmyf",
@@ -425,7 +971,7 @@
       "estimate": false,
       "bulk": false,
       "alsoIn": [],
-      "hot": 78
+      "hot": 72
     },
     {
       "id": "070fvjb",
@@ -446,7 +992,7 @@
       "estimate": false,
       "bulk": false,
       "alsoIn": [],
-      "hot": 64
+      "hot": 58
     },
     {
       "id": "1vq1j8z",
@@ -467,7 +1013,7 @@
       "estimate": false,
       "bulk": false,
       "alsoIn": [],
-      "hot": 71
+      "hot": 65
     },
     {
       "id": "0s8t9d7",
@@ -488,7 +1034,7 @@
       "estimate": false,
       "bulk": false,
       "alsoIn": [],
-      "hot": 65
+      "hot": 59
     },
     {
       "id": "0u2abhg",
@@ -509,7 +1055,7 @@
       "estimate": false,
       "bulk": false,
       "alsoIn": [],
-      "hot": 71
+      "hot": 65
     },
     {
       "id": "11v7cdf",
@@ -530,7 +1076,7 @@
       "estimate": false,
       "bulk": false,
       "alsoIn": [],
-      "hot": 76
+      "hot": 71
     },
     {
       "id": "12ts60m",
@@ -551,7 +1097,7 @@
       "estimate": false,
       "bulk": false,
       "alsoIn": [],
-      "hot": 69
+      "hot": 63
     },
     {
       "id": "0v2u8wx",
@@ -572,7 +1118,7 @@
       "estimate": false,
       "bulk": false,
       "alsoIn": [],
-      "hot": 75
+      "hot": 70
     },
     {
       "id": "0e4nlgh",
@@ -593,7 +1139,7 @@
       "estimate": false,
       "bulk": false,
       "alsoIn": [],
-      "hot": 65
+      "hot": 59
     },
     {
       "id": "1ft4jyv",
@@ -614,7 +1160,7 @@
       "estimate": false,
       "bulk": false,
       "alsoIn": [],
-      "hot": 68
+      "hot": 63
     },
     {
       "id": "0mbuxg1",
@@ -635,7 +1181,7 @@
       "estimate": false,
       "bulk": false,
       "alsoIn": [],
-      "hot": 62
+      "hot": 57
     },
     {
       "id": "0britr6",
@@ -656,7 +1202,7 @@
       "estimate": false,
       "bulk": false,
       "alsoIn": [],
-      "hot": 68
+      "hot": 63
     },
     {
       "id": "026la1u",
@@ -677,7 +1223,7 @@
       "estimate": false,
       "bulk": false,
       "alsoIn": [],
-      "hot": 64
+      "hot": 59
     },
     {
       "id": "0oqngfc",
@@ -698,7 +1244,7 @@
       "estimate": false,
       "bulk": false,
       "alsoIn": [],
-      "hot": 62
+      "hot": 57
     },
     {
       "id": "1vllcms",
@@ -719,7 +1265,7 @@
       "estimate": false,
       "bulk": false,
       "alsoIn": [],
-      "hot": 86
+      "hot": 80
     },
     {
       "id": "148qh1p",
@@ -740,7 +1286,7 @@
       "estimate": false,
       "bulk": false,
       "alsoIn": [],
-      "hot": 68
+      "hot": 63
     },
     {
       "id": "14ybo26",
@@ -761,7 +1307,7 @@
       "estimate": false,
       "bulk": false,
       "alsoIn": [],
-      "hot": 62
+      "hot": 56
     },
     {
       "id": "1jkdxac",
@@ -782,7 +1328,7 @@
       "estimate": false,
       "bulk": false,
       "alsoIn": [],
-      "hot": 61
+      "hot": 56
     },
     {
       "id": "0jez9pm",
@@ -803,7 +1349,7 @@
       "estimate": false,
       "bulk": false,
       "alsoIn": [],
-      "hot": 61
+      "hot": 56
     },
     {
       "id": "1xky8lt",
@@ -824,7 +1370,7 @@
       "estimate": false,
       "bulk": false,
       "alsoIn": [],
-      "hot": 60
+      "hot": 55
     },
     {
       "id": "089iisr",
@@ -845,7 +1391,7 @@
       "estimate": false,
       "bulk": false,
       "alsoIn": [],
-      "hot": 57
+      "hot": 52
     },
     {
       "id": "03c4voc",
@@ -866,7 +1412,7 @@
       "estimate": false,
       "bulk": false,
       "alsoIn": [],
-      "hot": 55
+      "hot": 50
     },
     {
       "id": "0lw2lmp",
@@ -887,7 +1433,7 @@
       "estimate": false,
       "bulk": false,
       "alsoIn": [],
-      "hot": 52
+      "hot": 48
     },
     {
       "id": "1kv0rq0",
@@ -908,7 +1454,7 @@
       "estimate": false,
       "bulk": false,
       "alsoIn": [],
-      "hot": 52
+      "hot": 48
     },
     {
       "id": "1c1fwno",
@@ -929,7 +1475,7 @@
       "estimate": false,
       "bulk": false,
       "alsoIn": [],
-      "hot": 55
+      "hot": 51
     },
     {
       "id": "0p0slmc",
@@ -950,7 +1496,7 @@
       "estimate": false,
       "bulk": false,
       "alsoIn": [],
-      "hot": 53
+      "hot": 49
     },
     {
       "id": "0h2z7x3",
@@ -971,7 +1517,7 @@
       "estimate": false,
       "bulk": false,
       "alsoIn": [],
-      "hot": 55
+      "hot": 51
     },
     {
       "id": "1he9x2z",
@@ -992,7 +1538,7 @@
       "estimate": false,
       "bulk": false,
       "alsoIn": [],
-      "hot": 59
+      "hot": 55
     },
     {
       "id": "1t1w225",
@@ -1013,7 +1559,7 @@
       "estimate": false,
       "bulk": false,
       "alsoIn": [],
-      "hot": 57
+      "hot": 52
     },
     {
       "id": "086wf99",
@@ -1034,7 +1580,7 @@
       "estimate": false,
       "bulk": false,
       "alsoIn": [],
-      "hot": 65
+      "hot": 61
     },
     {
       "id": "1idkwpz",
@@ -1055,7 +1601,7 @@
       "estimate": false,
       "bulk": false,
       "alsoIn": [],
-      "hot": 58
+      "hot": 54
     },
     {
       "id": "1abqp6o",
@@ -1076,7 +1622,7 @@
       "estimate": false,
       "bulk": false,
       "alsoIn": [],
-      "hot": 58
+      "hot": 54
     },
     {
       "id": "11q9jfd",
@@ -1097,7 +1643,7 @@
       "estimate": false,
       "bulk": false,
       "alsoIn": [],
-      "hot": 52
+      "hot": 48
     },
     {
       "id": "1z0pzok",
@@ -1118,7 +1664,7 @@
       "estimate": false,
       "bulk": false,
       "alsoIn": [],
-      "hot": 58
+      "hot": 54
     },
     {
       "id": "1euj5ac",
@@ -1139,7 +1685,7 @@
       "estimate": false,
       "bulk": false,
       "alsoIn": [],
-      "hot": 58
+      "hot": 54
     },
     {
       "id": "0mh1gzq",
@@ -1160,7 +1706,7 @@
       "estimate": false,
       "bulk": false,
       "alsoIn": [],
-      "hot": 58
+      "hot": 54
     },
     {
       "id": "1ge2mjg",
@@ -1181,7 +1727,7 @@
       "estimate": false,
       "bulk": false,
       "alsoIn": [],
-      "hot": 51
+      "hot": 47
     },
     {
       "id": "1slwwoe",
@@ -1202,7 +1748,7 @@
       "estimate": false,
       "bulk": false,
       "alsoIn": [],
-      "hot": 51
+      "hot": 47
     },
     {
       "id": "1ni75oo",
@@ -1223,7 +1769,7 @@
       "estimate": false,
       "bulk": false,
       "alsoIn": [],
-      "hot": 49
+      "hot": 45
     },
     {
       "id": "04miaxe",
@@ -1244,7 +1790,7 @@
       "estimate": false,
       "bulk": false,
       "alsoIn": [],
-      "hot": 50
+      "hot": 46
     },
     {
       "id": "06npc79",
@@ -1265,7 +1811,7 @@
       "estimate": false,
       "bulk": false,
       "alsoIn": [],
-      "hot": 50
+      "hot": 46
     },
     {
       "id": "0wuzjph",
@@ -1286,7 +1832,7 @@
       "estimate": false,
       "bulk": false,
       "alsoIn": [],
-      "hot": 49
+      "hot": 45
     },
     {
       "id": "008hx3c",
@@ -1307,7 +1853,7 @@
       "estimate": false,
       "bulk": false,
       "alsoIn": [],
-      "hot": 48
+      "hot": 45
     },
     {
       "id": "0hdb1dd",
@@ -1328,7 +1874,7 @@
       "estimate": false,
       "bulk": false,
       "alsoIn": [],
-      "hot": 48
+      "hot": 44
     },
     {
       "id": "02da55a",
@@ -1349,7 +1895,7 @@
       "estimate": false,
       "bulk": false,
       "alsoIn": [],
-      "hot": 48
+      "hot": 44
     },
     {
       "id": "02f5agp",
@@ -1370,7 +1916,7 @@
       "estimate": false,
       "bulk": false,
       "alsoIn": [],
-      "hot": 47
+      "hot": 44
     },
     {
       "id": "1pebmt7",
@@ -1391,7 +1937,7 @@
       "estimate": false,
       "bulk": false,
       "alsoIn": [],
-      "hot": 52
+      "hot": 48
     },
     {
       "id": "0wqp65k",
@@ -1412,7 +1958,7 @@
       "estimate": false,
       "bulk": false,
       "alsoIn": [],
-      "hot": 52
+      "hot": 48
     },
     {
       "id": "0tl9eki",
@@ -1433,7 +1979,7 @@
       "estimate": false,
       "bulk": false,
       "alsoIn": [],
-      "hot": 50
+      "hot": 47
     },
     {
       "id": "15x5sif",
@@ -1454,7 +2000,7 @@
       "estimate": false,
       "bulk": false,
       "alsoIn": [],
-      "hot": 50
+      "hot": 47
     },
     {
       "id": "1cyddse",
@@ -1475,7 +2021,7 @@
       "estimate": false,
       "bulk": false,
       "alsoIn": [],
-      "hot": 51
+      "hot": 48
     },
     {
       "id": "04kctsb",
@@ -1496,7 +2042,7 @@
       "estimate": false,
       "bulk": false,
       "alsoIn": [],
-      "hot": 58
+      "hot": 54
     },
     {
       "id": "18borca",
@@ -1517,7 +2063,7 @@
       "estimate": false,
       "bulk": false,
       "alsoIn": [],
-      "hot": 51
+      "hot": 48
     },
     {
       "id": "1b05jd4",
@@ -1538,7 +2084,7 @@
       "estimate": false,
       "bulk": false,
       "alsoIn": [],
-      "hot": 51
+      "hot": 48
     },
     {
       "id": "0m6vt77",
@@ -1559,7 +2105,7 @@
       "estimate": false,
       "bulk": false,
       "alsoIn": [],
-      "hot": 57
+      "hot": 54
     },
     {
       "id": "1xofpen",
@@ -1580,7 +2126,7 @@
       "estimate": false,
       "bulk": false,
       "alsoIn": [],
-      "hot": 51
+      "hot": 48
     },
     {
       "id": "0amrixy",
@@ -1601,7 +2147,7 @@
       "estimate": false,
       "bulk": false,
       "alsoIn": [],
-      "hot": 51
+      "hot": 48
     },
     {
       "id": "140t4o1",
@@ -1622,7 +2168,7 @@
       "estimate": false,
       "bulk": false,
       "alsoIn": [],
-      "hot": 45
+      "hot": 41
     },
     {
       "id": "06cmofk",
@@ -1643,7 +2189,7 @@
       "estimate": false,
       "bulk": false,
       "alsoIn": [],
-      "hot": 51
+      "hot": 47
     },
     {
       "id": "08drre1",
@@ -1664,7 +2210,7 @@
       "estimate": false,
       "bulk": false,
       "alsoIn": [],
-      "hot": 57
+      "hot": 54
     },
     {
       "id": "1l3lmvs",
@@ -1685,7 +2231,7 @@
       "estimate": false,
       "bulk": false,
       "alsoIn": [],
-      "hot": 44
+      "hot": 41
     },
     {
       "id": "0c971db",
@@ -1706,7 +2252,7 @@
       "estimate": false,
       "bulk": false,
       "alsoIn": [],
-      "hot": 51
+      "hot": 47
     },
     {
       "id": "1laac4w",
@@ -1727,7 +2273,7 @@
       "estimate": false,
       "bulk": false,
       "alsoIn": [],
-      "hot": 42
+      "hot": 39
     },
     {
       "id": "1h06gvl",
@@ -1748,7 +2294,7 @@
       "estimate": false,
       "bulk": false,
       "alsoIn": [],
-      "hot": 49
+      "hot": 46
     },
     {
       "id": "0mpluh0",
@@ -1769,7 +2315,7 @@
       "estimate": false,
       "bulk": false,
       "alsoIn": [],
-      "hot": 55
+      "hot": 52
     },
     {
       "id": "114fal7",
@@ -1790,7 +2336,7 @@
       "estimate": false,
       "bulk": false,
       "alsoIn": [],
-      "hot": 49
+      "hot": 46
     },
     {
       "id": "0uqzew9",
@@ -1811,7 +2357,7 @@
       "estimate": false,
       "bulk": false,
       "alsoIn": [],
-      "hot": 49
+      "hot": 46
     },
     {
       "id": "1pxeo0g",
@@ -1832,7 +2378,7 @@
       "estimate": false,
       "bulk": false,
       "alsoIn": [],
-      "hot": 43
+      "hot": 40
     },
     {
       "id": "1i4ryfy",
@@ -1853,7 +2399,7 @@
       "estimate": false,
       "bulk": false,
       "alsoIn": [],
-      "hot": 48
+      "hot": 45
     },
     {
       "id": "0okh29t",
@@ -1874,7 +2420,7 @@
       "estimate": false,
       "bulk": false,
       "alsoIn": [],
-      "hot": 49
+      "hot": 46
     },
     {
       "id": "02z6yk9",
@@ -1895,7 +2441,7 @@
       "estimate": false,
       "bulk": false,
       "alsoIn": [],
-      "hot": 48
+      "hot": 45
     },
     {
       "id": "1fhzygd",
@@ -1916,7 +2462,7 @@
       "estimate": false,
       "bulk": false,
       "alsoIn": [],
-      "hot": 43
+      "hot": 40
     },
     {
       "id": "1phs2sc",
@@ -1937,7 +2483,7 @@
       "estimate": false,
       "bulk": false,
       "alsoIn": [],
-      "hot": 49
+      "hot": 46
     },
     {
       "id": "11ahks7",
@@ -1958,7 +2504,7 @@
       "estimate": false,
       "bulk": false,
       "alsoIn": [],
-      "hot": 41
+      "hot": 38
     },
     {
       "id": "17twqws",
@@ -1979,7 +2525,7 @@
       "estimate": false,
       "bulk": false,
       "alsoIn": [],
-      "hot": 42
+      "hot": 38
     },
     {
       "id": "1q4439g",
@@ -2000,7 +2546,7 @@
       "estimate": false,
       "bulk": false,
       "alsoIn": [],
-      "hot": 48
+      "hot": 45
     },
     {
       "id": "1j0deu0",
@@ -2021,7 +2567,7 @@
       "estimate": false,
       "bulk": false,
       "alsoIn": [],
-      "hot": 49
+      "hot": 45
     },
     {
       "id": "0ky42ob",
@@ -2042,7 +2588,7 @@
       "estimate": false,
       "bulk": false,
       "alsoIn": [],
-      "hot": 61
+      "hot": 58
     },
     {
       "id": "0vvj9bo",
@@ -2063,7 +2609,7 @@
       "estimate": false,
       "bulk": false,
       "alsoIn": [],
-      "hot": 48
+      "hot": 45
     },
     {
       "id": "1c0mgic",
@@ -2084,7 +2630,7 @@
       "estimate": false,
       "bulk": false,
       "alsoIn": [],
-      "hot": 48
+      "hot": 45
     },
     {
       "id": "0o5x8be",
@@ -2105,7 +2651,7 @@
       "estimate": false,
       "bulk": false,
       "alsoIn": [],
-      "hot": 48
+      "hot": 45
     },
     {
       "id": "12f85ot",
@@ -2126,7 +2672,7 @@
       "estimate": false,
       "bulk": false,
       "alsoIn": [],
-      "hot": 48
+      "hot": 45
     },
     {
       "id": "0k7zk18",
@@ -2147,7 +2693,7 @@
       "estimate": false,
       "bulk": false,
       "alsoIn": [],
-      "hot": 48
+      "hot": 45
     },
     {
       "id": "0kj7oup",
@@ -2168,7 +2714,7 @@
       "estimate": false,
       "bulk": false,
       "alsoIn": [],
-      "hot": 48
+      "hot": 45
     },
     {
       "id": "1wlb3gj",
@@ -2189,7 +2735,7 @@
       "estimate": false,
       "bulk": false,
       "alsoIn": [],
-      "hot": 48
+      "hot": 45
     },
     {
       "id": "1j9jmyk",
@@ -2210,7 +2756,7 @@
       "estimate": false,
       "bulk": false,
       "alsoIn": [],
-      "hot": 54
+      "hot": 51
     },
     {
       "id": "105ea4p",
@@ -2231,7 +2777,7 @@
       "estimate": false,
       "bulk": false,
       "alsoIn": [],
-      "hot": 42
+      "hot": 39
     },
     {
       "id": "0ta4spt",
@@ -2252,7 +2798,7 @@
       "estimate": false,
       "bulk": false,
       "alsoIn": [],
-      "hot": 48
+      "hot": 45
     },
     {
       "id": "0vxzte7",
@@ -2273,7 +2819,7 @@
       "estimate": false,
       "bulk": false,
       "alsoIn": [],
-      "hot": 48
+      "hot": 45
     },
     {
       "id": "15yed8t",
@@ -2294,7 +2840,7 @@
       "estimate": false,
       "bulk": false,
       "alsoIn": [],
-      "hot": 41
+      "hot": 38
     },
     {
       "id": "0tw1v88",
@@ -2315,7 +2861,7 @@
       "estimate": false,
       "bulk": false,
       "alsoIn": [],
-      "hot": 40
+      "hot": 37
     },
     {
       "id": "1detpb2",
@@ -2336,7 +2882,7 @@
       "estimate": false,
       "bulk": false,
       "alsoIn": [],
-      "hot": 41
+      "hot": 38
     },
     {
       "id": "0gno3nc",
@@ -2357,7 +2903,7 @@
       "estimate": false,
       "bulk": false,
       "alsoIn": [],
-      "hot": 47
+      "hot": 44
     },
     {
       "id": "06e5ksg",
@@ -2378,7 +2924,7 @@
       "estimate": false,
       "bulk": false,
       "alsoIn": [],
-      "hot": 41
+      "hot": 38
     },
     {
       "id": "1gzflii",
@@ -2399,7 +2945,7 @@
       "estimate": false,
       "bulk": false,
       "alsoIn": [],
-      "hot": 40
+      "hot": 37
     },
     {
       "id": "1k7eezw",
@@ -2420,7 +2966,7 @@
       "estimate": false,
       "bulk": false,
       "alsoIn": [],
-      "hot": 41
+      "hot": 38
     },
     {
       "id": "0gncqbl",
@@ -2441,7 +2987,7 @@
       "estimate": false,
       "bulk": false,
       "alsoIn": [],
-      "hot": 47
+      "hot": 44
     },
     {
       "id": "14xdtx8",
@@ -2462,7 +3008,7 @@
       "estimate": false,
       "bulk": false,
       "alsoIn": [],
-      "hot": 46
+      "hot": 43
     },
     {
       "id": "0rqtuwm",
@@ -2483,7 +3029,7 @@
       "estimate": false,
       "bulk": false,
       "alsoIn": [],
-      "hot": 41
+      "hot": 38
     },
     {
       "id": "1vf5skg",
@@ -2504,7 +3050,7 @@
       "estimate": false,
       "bulk": false,
       "alsoIn": [],
-      "hot": 40
+      "hot": 38
     },
     {
       "id": "1y6rfuo",
@@ -2525,7 +3071,7 @@
       "estimate": false,
       "bulk": false,
       "alsoIn": [],
-      "hot": 45
+      "hot": 43
     },
     {
       "id": "0gkaz7u",
@@ -2546,7 +3092,7 @@
       "estimate": false,
       "bulk": false,
       "alsoIn": [],
-      "hot": 40
+      "hot": 37
     },
     {
       "id": "16trgdg",
@@ -2567,7 +3113,7 @@
       "estimate": false,
       "bulk": false,
       "alsoIn": [],
-      "hot": 40
+      "hot": 37
     },
     {
       "id": "134myg8",
@@ -2588,7 +3134,7 @@
       "estimate": false,
       "bulk": false,
       "alsoIn": [],
-      "hot": 51
+      "hot": 48
     },
     {
       "id": "05tmyq3",
@@ -2609,7 +3155,7 @@
       "estimate": false,
       "bulk": false,
       "alsoIn": [],
-      "hot": 41
+      "hot": 38
     },
     {
       "id": "0np2tyk",
@@ -2630,7 +3176,7 @@
       "estimate": false,
       "bulk": false,
       "alsoIn": [],
-      "hot": 40
+      "hot": 38
     },
     {
       "id": "16tzn0h",
@@ -2651,7 +3197,7 @@
       "estimate": false,
       "bulk": false,
       "alsoIn": [],
-      "hot": 40
+      "hot": 37
     },
     {
       "id": "02qzia7",
@@ -2672,7 +3218,7 @@
       "estimate": false,
       "bulk": false,
       "alsoIn": [],
-      "hot": 37
+      "hot": 34
     },
     {
       "id": "1q7nt8d",
@@ -2693,7 +3239,7 @@
       "estimate": false,
       "bulk": false,
       "alsoIn": [],
-      "hot": 34
+      "hot": 32
     },
     {
       "id": "09hexy9",
@@ -2714,7 +3260,7 @@
       "estimate": false,
       "bulk": false,
       "alsoIn": [],
-      "hot": 34
+      "hot": 31
     },
     {
       "id": "06ecgy2",
@@ -2735,7 +3281,7 @@
       "estimate": false,
       "bulk": false,
       "alsoIn": [],
-      "hot": 34
+      "hot": 31
     },
     {
       "id": "0k77i4c",
@@ -2756,7 +3302,7 @@
       "estimate": false,
       "bulk": false,
       "alsoIn": [],
-      "hot": 33
+      "hot": 31
     },
     {
       "id": "19kwxct",
@@ -2777,7 +3323,7 @@
       "estimate": false,
       "bulk": false,
       "alsoIn": [],
-      "hot": 35
+      "hot": 33
     },
     {
       "id": "0hoppn0",
@@ -2798,7 +3344,7 @@
       "estimate": false,
       "bulk": false,
       "alsoIn": [],
-      "hot": 35
+      "hot": 33
     },
     {
       "id": "0c1okw3",
@@ -2819,7 +3365,7 @@
       "estimate": false,
       "bulk": false,
       "alsoIn": [],
-      "hot": 35
+      "hot": 33
     },
     {
       "id": "1pfg3fw",
@@ -2840,7 +3386,7 @@
       "estimate": false,
       "bulk": false,
       "alsoIn": [],
-      "hot": 32
+      "hot": 30
     },
     {
       "id": "0dm9vn0",
@@ -2861,7 +3407,7 @@
       "estimate": false,
       "bulk": false,
       "alsoIn": [],
-      "hot": 34
+      "hot": 32
     },
     {
       "id": "1sh0z4i",
@@ -2882,7 +3428,7 @@
       "estimate": false,
       "bulk": false,
       "alsoIn": [],
-      "hot": 33
+      "hot": 31
     },
     {
       "id": "0vrlp23",
@@ -2903,7 +3449,7 @@
       "estimate": false,
       "bulk": false,
       "alsoIn": [],
-      "hot": 33
+      "hot": 31
     },
     {
       "id": "19f9ooe",
@@ -2924,7 +3470,7 @@
       "estimate": false,
       "bulk": false,
       "alsoIn": [],
-      "hot": 39
+      "hot": 37
     },
     {
       "id": "1hn9862",
@@ -2945,7 +3491,7 @@
       "estimate": false,
       "bulk": false,
       "alsoIn": [],
-      "hot": 33
+      "hot": 31
     },
     {
       "id": "0ew7wja",
@@ -2966,7 +3512,7 @@
       "estimate": false,
       "bulk": false,
       "alsoIn": [],
-      "hot": 33
+      "hot": 31
     },
     {
       "id": "1w0kziu",
@@ -2987,7 +3533,7 @@
       "estimate": false,
       "bulk": false,
       "alsoIn": [],
-      "hot": 32
+      "hot": 31
     },
     {
       "id": "10a990a",
@@ -3008,7 +3554,7 @@
       "estimate": false,
       "bulk": false,
       "alsoIn": [],
-      "hot": 44
+      "hot": 43
     },
     {
       "id": "0d12at4",
@@ -3029,7 +3575,7 @@
       "estimate": false,
       "bulk": false,
       "alsoIn": [],
-      "hot": 44
+      "hot": 42
     },
     {
       "id": "0ojgtgz",
@@ -3050,7 +3596,7 @@
       "estimate": false,
       "bulk": false,
       "alsoIn": [],
-      "hot": 32
+      "hot": 30
     },
     {
       "id": "0yjx82o",
@@ -3071,7 +3617,7 @@
       "estimate": false,
       "bulk": false,
       "alsoIn": [],
-      "hot": 37
+      "hot": 35
     },
     {
       "id": "105o6af",
@@ -3092,7 +3638,7 @@
       "estimate": false,
       "bulk": false,
       "alsoIn": [],
-      "hot": 37
+      "hot": 35
     },
     {
       "id": "18aeel9",
@@ -3113,7 +3659,7 @@
       "estimate": false,
       "bulk": false,
       "alsoIn": [],
-      "hot": 37
+      "hot": 35
     },
     {
       "id": "0yko8ir",
@@ -3134,7 +3680,7 @@
       "estimate": false,
       "bulk": false,
       "alsoIn": [],
-      "hot": 37
+      "hot": 35
     },
     {
       "id": "060plf2",
@@ -3155,7 +3701,7 @@
       "estimate": false,
       "bulk": false,
       "alsoIn": [],
-      "hot": 31
+      "hot": 29
     },
     {
       "id": "1rxcion",
@@ -3176,7 +3722,7 @@
       "estimate": false,
       "bulk": false,
       "alsoIn": [],
-      "hot": 29
+      "hot": 27
     },
     {
       "id": "1blj0p0",
@@ -3197,7 +3743,7 @@
       "estimate": false,
       "bulk": false,
       "alsoIn": [],
-      "hot": 36
+      "hot": 35
     },
     {
       "id": "04x8qk0",
@@ -3218,7 +3764,7 @@
       "estimate": false,
       "bulk": false,
       "alsoIn": [],
-      "hot": 29
+      "hot": 28
     },
     {
       "id": "1r3s4ww",
@@ -3239,7 +3785,7 @@
       "estimate": false,
       "bulk": false,
       "alsoIn": [],
-      "hot": 36
+      "hot": 35
     },
     {
       "id": "1dt0vv4",
@@ -3260,7 +3806,7 @@
       "estimate": false,
       "bulk": false,
       "alsoIn": [],
-      "hot": 48
+      "hot": 47
     },
     {
       "id": "14et0vh",
@@ -3281,7 +3827,7 @@
       "estimate": false,
       "bulk": false,
       "alsoIn": [],
-      "hot": 30
+      "hot": 28
     },
     {
       "id": "1s1qshe",
@@ -3302,7 +3848,7 @@
       "estimate": false,
       "bulk": false,
       "alsoIn": [],
-      "hot": 30
+      "hot": 28
     },
     {
       "id": "0f3rdy9",
@@ -3323,7 +3869,7 @@
       "estimate": false,
       "bulk": false,
       "alsoIn": [],
-      "hot": 30
+      "hot": 28
     },
     {
       "id": "1xzczmx",
@@ -3344,7 +3890,7 @@
       "estimate": false,
       "bulk": false,
       "alsoIn": [],
-      "hot": 35
+      "hot": 33
     },
     {
       "id": "1536870",
@@ -3365,7 +3911,7 @@
       "estimate": false,
       "bulk": false,
       "alsoIn": [],
-      "hot": 29
+      "hot": 28
     },
     {
       "id": "14trxfr",
@@ -3386,7 +3932,7 @@
       "estimate": false,
       "bulk": false,
       "alsoIn": [],
-      "hot": 36
+      "hot": 34
     },
     {
       "id": "1fbxnes",
@@ -3407,7 +3953,7 @@
       "estimate": false,
       "bulk": false,
       "alsoIn": [],
-      "hot": 29
+      "hot": 28
     },
     {
       "id": "0ngcmvp",
@@ -3428,7 +3974,7 @@
       "estimate": false,
       "bulk": false,
       "alsoIn": [],
-      "hot": 42
+      "hot": 40
     },
     {
       "id": "0u14ydl",
@@ -3449,7 +3995,7 @@
       "estimate": false,
       "bulk": false,
       "alsoIn": [],
-      "hot": 28
+      "hot": 27
     },
     {
       "id": "1vp1dk2",
@@ -3470,7 +4016,7 @@
       "estimate": false,
       "bulk": false,
       "alsoIn": [],
-      "hot": 35
+      "hot": 33
     },
     {
       "id": "100a765",
@@ -3491,7 +4037,7 @@
       "estimate": false,
       "bulk": false,
       "alsoIn": [],
-      "hot": 35
+      "hot": 34
     },
     {
       "id": "0jnze8f",
@@ -3512,7 +4058,7 @@
       "estimate": false,
       "bulk": false,
       "alsoIn": [],
-      "hot": 29
+      "hot": 28
     },
     {
       "id": "1ftv28p",
@@ -3533,7 +4079,7 @@
       "estimate": false,
       "bulk": false,
       "alsoIn": [],
-      "hot": 35
+      "hot": 34
     },
     {
       "id": "1kqtu7a",
@@ -3554,7 +4100,7 @@
       "estimate": false,
       "bulk": false,
       "alsoIn": [],
-      "hot": 29
+      "hot": 28
     },
     {
       "id": "19qvd9t",
@@ -3575,7 +4121,7 @@
       "estimate": false,
       "bulk": false,
       "alsoIn": [],
-      "hot": 29
+      "hot": 28
     },
     {
       "id": "1egq59t",
@@ -3596,7 +4142,7 @@
       "estimate": false,
       "bulk": false,
       "alsoIn": [],
-      "hot": 35
+      "hot": 34
     },
     {
       "id": "0xg36u6",
@@ -3617,7 +4163,7 @@
       "estimate": false,
       "bulk": false,
       "alsoIn": [],
-      "hot": 34
+      "hot": 33
     },
     {
       "id": "1qrz7ee",
@@ -3638,7 +4184,7 @@
       "estimate": false,
       "bulk": false,
       "alsoIn": [],
-      "hot": 34
+      "hot": 33
     },
     {
       "id": "0x3rp4k",
@@ -3659,7 +4205,7 @@
       "estimate": false,
       "bulk": false,
       "alsoIn": [],
-      "hot": 35
+      "hot": 33
     },
     {
       "id": "1jhwpz3",
@@ -3680,7 +4226,7 @@
       "estimate": false,
       "bulk": false,
       "alsoIn": [],
-      "hot": 35
+      "hot": 33
     },
     {
       "id": "1k8lumw",
@@ -3701,7 +4247,7 @@
       "estimate": false,
       "bulk": false,
       "alsoIn": [],
-      "hot": 41
+      "hot": 40
     },
     {
       "id": "00f5zpf",
@@ -3722,7 +4268,7 @@
       "estimate": false,
       "bulk": false,
       "alsoIn": [],
-      "hot": 29
+      "hot": 27
     },
     {
       "id": "1ptsx7q",
@@ -3743,7 +4289,7 @@
       "estimate": false,
       "bulk": false,
       "alsoIn": [],
-      "hot": 35
+      "hot": 33
     },
     {
       "id": "1d1arke",
@@ -3764,7 +4310,7 @@
       "estimate": false,
       "bulk": false,
       "alsoIn": [],
-      "hot": 28
+      "hot": 27
     },
     {
       "id": "0wtmjxk",
@@ -3785,7 +4331,7 @@
       "estimate": false,
       "bulk": false,
       "alsoIn": [],
-      "hot": 35
+      "hot": 33
     },
     {
       "id": "1rnd0sk",
@@ -3806,7 +4352,7 @@
       "estimate": false,
       "bulk": false,
       "alsoIn": [],
-      "hot": 35
+      "hot": 33
     },
     {
       "id": "04na7kb",
@@ -3827,7 +4373,7 @@
       "estimate": false,
       "bulk": false,
       "alsoIn": [],
-      "hot": 35
+      "hot": 33
     },
     {
       "id": "02b73mz",
@@ -3848,7 +4394,7 @@
       "estimate": false,
       "bulk": false,
       "alsoIn": [],
-      "hot": 33
+      "hot": 32
     },
     {
       "id": "0s66hzk",
@@ -3869,7 +4415,7 @@
       "estimate": false,
       "bulk": false,
       "alsoIn": [],
-      "hot": 28
+      "hot": 27
     },
     {
       "id": "0vj7180",
@@ -3890,7 +4436,7 @@
       "estimate": false,
       "bulk": false,
       "alsoIn": [],
-      "hot": 46
+      "hot": 44
     },
     {
       "id": "16ws8z7",
@@ -3911,7 +4457,7 @@
       "estimate": false,
       "bulk": false,
       "alsoIn": [],
-      "hot": 28
+      "hot": 27
     },
     {
       "id": "0izxmow",
@@ -3932,7 +4478,7 @@
       "estimate": false,
       "bulk": false,
       "alsoIn": [],
-      "hot": 30
+      "hot": 28
     },
     {
       "id": "1luqydp",
@@ -3953,7 +4499,7 @@
       "estimate": false,
       "bulk": false,
       "alsoIn": [],
-      "hot": 29
+      "hot": 28
     },
     {
       "id": "09ldxqd",
@@ -3974,7 +4520,7 @@
       "estimate": false,
       "bulk": false,
       "alsoIn": [],
-      "hot": 27
+      "hot": 25
     },
     {
       "id": "1v5cg60",
@@ -3995,7 +4541,7 @@
       "estimate": false,
       "bulk": false,
       "alsoIn": [],
-      "hot": 28
+      "hot": 27
     },
     {
       "id": "11yvo2t",
@@ -4016,7 +4562,7 @@
       "estimate": false,
       "bulk": false,
       "alsoIn": [],
-      "hot": 32
+      "hot": 31
     },
     {
       "id": "07ysqmd",
@@ -4037,7 +4583,7 @@
       "estimate": false,
       "bulk": false,
       "alsoIn": [],
-      "hot": 26
+      "hot": 24
     },
     {
       "id": "1wmq1oj",
@@ -4058,7 +4604,7 @@
       "estimate": false,
       "bulk": false,
       "alsoIn": [],
-      "hot": 32
+      "hot": 31
     },
     {
       "id": "1xsa3n1",
@@ -4079,7 +4625,7 @@
       "estimate": false,
       "bulk": false,
       "alsoIn": [],
-      "hot": 33
+      "hot": 31
     },
     {
       "id": "0rla0y9",
@@ -4100,7 +4646,7 @@
       "estimate": false,
       "bulk": false,
       "alsoIn": [],
-      "hot": 32
+      "hot": 31
     },
     {
       "id": "0hily1j",
@@ -4121,7 +4667,7 @@
       "estimate": false,
       "bulk": false,
       "alsoIn": [],
-      "hot": 25
+      "hot": 24
     },
     {
       "id": "0nkpv8e",
@@ -4142,7 +4688,7 @@
       "estimate": false,
       "bulk": false,
       "alsoIn": [],
-      "hot": 25
+      "hot": 24
     },
     {
       "id": "1afawb8",
@@ -4163,7 +4709,7 @@
       "estimate": false,
       "bulk": false,
       "alsoIn": [],
-      "hot": 25
+      "hot": 24
     },
     {
       "id": "19nnnc9",
@@ -4184,7 +4730,7 @@
       "estimate": false,
       "bulk": false,
       "alsoIn": [],
-      "hot": 37
+      "hot": 36
     },
     {
       "id": "1qth9eq",
@@ -4205,7 +4751,7 @@
       "estimate": false,
       "bulk": false,
       "alsoIn": [],
-      "hot": 29
+      "hot": 28
     },
     {
       "id": "0uqiufy",
@@ -4226,7 +4772,7 @@
       "estimate": false,
       "bulk": false,
       "alsoIn": [],
-      "hot": 31
+      "hot": 30
     },
     {
       "id": "07hxpuj",
@@ -4247,7 +4793,7 @@
       "estimate": false,
       "bulk": false,
       "alsoIn": [],
-      "hot": 31
+      "hot": 30
     },
     {
       "id": "1ljlzy9",
@@ -4268,7 +4814,7 @@
       "estimate": false,
       "bulk": false,
       "alsoIn": [],
-      "hot": 31
+      "hot": 30
     },
     {
       "id": "0gd6lkt",
@@ -4289,7 +4835,7 @@
       "estimate": false,
       "bulk": false,
       "alsoIn": [],
-      "hot": 31
+      "hot": 30
     },
     {
       "id": "1vf2dg0",
@@ -4310,7 +4856,7 @@
       "estimate": false,
       "bulk": false,
       "alsoIn": [],
-      "hot": 30
+      "hot": 29
     },
     {
       "id": "1yevpf2",
@@ -4331,7 +4877,7 @@
       "estimate": false,
       "bulk": false,
       "alsoIn": [],
-      "hot": 23
+      "hot": 22
     },
     {
       "id": "1ddn39j",
@@ -4352,7 +4898,7 @@
       "estimate": false,
       "bulk": false,
       "alsoIn": [],
-      "hot": 25
+      "hot": 24
     },
     {
       "id": "183p861",
@@ -4373,7 +4919,7 @@
       "estimate": false,
       "bulk": false,
       "alsoIn": [],
-      "hot": 30
+      "hot": 29
     },
     {
       "id": "0rblsp1",
@@ -4394,7 +4940,7 @@
       "estimate": false,
       "bulk": false,
       "alsoIn": [],
-      "hot": 36
+      "hot": 35
     },
     {
       "id": "1qyokez",
@@ -4415,7 +4961,7 @@
       "estimate": false,
       "bulk": false,
       "alsoIn": [],
-      "hot": 24
+      "hot": 23
     },
     {
       "id": "14rhn95",
@@ -4436,7 +4982,7 @@
       "estimate": false,
       "bulk": false,
       "alsoIn": [],
-      "hot": 24
+      "hot": 23
     },
     {
       "id": "0svolkk",
@@ -4457,7 +5003,7 @@
       "estimate": false,
       "bulk": false,
       "alsoIn": [],
-      "hot": 22
+      "hot": 21
     },
     {
       "id": "0ahihiw",
@@ -4499,7 +5045,7 @@
       "estimate": false,
       "bulk": false,
       "alsoIn": [],
-      "hot": 29
+      "hot": 28
     },
     {
       "id": "0sxryyy",
@@ -4520,7 +5066,7 @@
       "estimate": false,
       "bulk": false,
       "alsoIn": [],
-      "hot": 29
+      "hot": 28
     },
     {
       "id": "04mk9n1",
@@ -4541,7 +5087,7 @@
       "estimate": false,
       "bulk": false,
       "alsoIn": [],
-      "hot": 29
+      "hot": 28
     },
     {
       "id": "1an8kpk",
@@ -4562,7 +5108,7 @@
       "estimate": false,
       "bulk": false,
       "alsoIn": [],
-      "hot": 23
+      "hot": 22
     },
     {
       "id": "1p920x5",
@@ -4583,7 +5129,7 @@
       "estimate": false,
       "bulk": false,
       "alsoIn": [],
-      "hot": 29
+      "hot": 28
     },
     {
       "id": "1q5j9r1",
@@ -4604,7 +5150,7 @@
       "estimate": false,
       "bulk": false,
       "alsoIn": [],
-      "hot": 28
+      "hot": 27
     },
     {
       "id": "1wdobua",
@@ -4625,7 +5171,7 @@
       "estimate": false,
       "bulk": false,
       "alsoIn": [],
-      "hot": 29
+      "hot": 28
     },
     {
       "id": "0xwk5aj",
@@ -4646,7 +5192,7 @@
       "estimate": false,
       "bulk": false,
       "alsoIn": [],
-      "hot": 29
+      "hot": 28
     },
     {
       "id": "0a94nc2",
@@ -4667,7 +5213,7 @@
       "estimate": false,
       "bulk": false,
       "alsoIn": [],
-      "hot": 29
+      "hot": 28
     },
     {
       "id": "0poi2km",
@@ -4688,7 +5234,7 @@
       "estimate": false,
       "bulk": false,
       "alsoIn": [],
-      "hot": 23
+      "hot": 22
     },
     {
       "id": "1k5g3mk",
@@ -4709,7 +5255,7 @@
       "estimate": false,
       "bulk": false,
       "alsoIn": [],
-      "hot": 28
+      "hot": 27
     },
     {
       "id": "192s84u",
@@ -4730,7 +5276,7 @@
       "estimate": false,
       "bulk": false,
       "alsoIn": [],
-      "hot": 34
+      "hot": 33
     },
     {
       "id": "13xzi0l",
@@ -4751,7 +5297,7 @@
       "estimate": false,
       "bulk": false,
       "alsoIn": [],
-      "hot": 23
+      "hot": 22
     },
     {
       "id": "1eaqdjr",
@@ -4814,7 +5360,7 @@
       "estimate": false,
       "bulk": false,
       "alsoIn": [],
-      "hot": 28
+      "hot": 27
     },
     {
       "id": "1n9u5ax",
@@ -4856,7 +5402,7 @@
       "estimate": false,
       "bulk": false,
       "alsoIn": [],
-      "hot": 35
+      "hot": 34
     },
     {
       "id": "1c2od8i",
@@ -4898,7 +5444,7 @@
       "estimate": false,
       "bulk": false,
       "alsoIn": [],
-      "hot": 22
+      "hot": 21
     },
     {
       "id": "06f2235",
@@ -4919,7 +5465,7 @@
       "estimate": false,
       "bulk": false,
       "alsoIn": [],
-      "hot": 35
+      "hot": 34
     },
     {
       "id": "1064xfr",
@@ -4940,7 +5486,7 @@
       "estimate": false,
       "bulk": false,
       "alsoIn": [],
-      "hot": 22
+      "hot": 21
     },
     {
       "id": "1tp4rdi",
@@ -4961,7 +5507,7 @@
       "estimate": false,
       "bulk": false,
       "alsoIn": [],
-      "hot": 24
+      "hot": 23
     },
     {
       "id": "0wtvq1m",
@@ -4982,7 +5528,7 @@
       "estimate": false,
       "bulk": false,
       "alsoIn": [],
-      "hot": 22
+      "hot": 21
     },
     {
       "id": "0rvepor",
@@ -5024,7 +5570,7 @@
       "estimate": false,
       "bulk": false,
       "alsoIn": [],
-      "hot": 21
+      "hot": 20
     },
     {
       "id": "0f5z5y9",
@@ -5045,7 +5591,7 @@
       "estimate": false,
       "bulk": false,
       "alsoIn": [],
-      "hot": 27
+      "hot": 26
     },
     {
       "id": "1wgumtp",
@@ -5066,7 +5612,7 @@
       "estimate": false,
       "bulk": false,
       "alsoIn": [],
-      "hot": 27
+      "hot": 26
     },
     {
       "id": "0aiqc16",
@@ -5087,7 +5633,7 @@
       "estimate": false,
       "bulk": false,
       "alsoIn": [],
-      "hot": 21
+      "hot": 20
     },
     {
       "id": "1egsx7g",
@@ -5108,7 +5654,7 @@
       "estimate": false,
       "bulk": false,
       "alsoIn": [],
-      "hot": 27
+      "hot": 26
     },
     {
       "id": "0yctai6",
@@ -5129,7 +5675,7 @@
       "estimate": false,
       "bulk": false,
       "alsoIn": [],
-      "hot": 21
+      "hot": 20
     },
     {
       "id": "0obp3n3",
@@ -5150,7 +5696,7 @@
       "estimate": false,
       "bulk": false,
       "alsoIn": [],
-      "hot": 21
+      "hot": 20
     },
     {
       "id": "0tdnvk5",
@@ -5213,7 +5759,7 @@
       "estimate": false,
       "bulk": false,
       "alsoIn": [],
-      "hot": 27
+      "hot": 26
     },
     {
       "id": "08ebgwx",
@@ -5423,7 +5969,7 @@
       "estimate": false,
       "bulk": false,
       "alsoIn": [],
-      "hot": 26
+      "hot": 25
     },
     {
       "id": "0s2hy4y",
@@ -5444,7 +5990,7 @@
       "estimate": false,
       "bulk": false,
       "alsoIn": [],
-      "hot": 26
+      "hot": 25
     },
     {
       "id": "0oqkaqc",
@@ -5465,7 +6011,7 @@
       "estimate": false,
       "bulk": false,
       "alsoIn": [],
-      "hot": 26
+      "hot": 25
     },
     {
       "id": "1hj9olz",
@@ -5507,7 +6053,7 @@
       "estimate": false,
       "bulk": false,
       "alsoIn": [],
-      "hot": 26
+      "hot": 25
     },
     {
       "id": "1ovaco2",
@@ -5528,7 +6074,7 @@
       "estimate": false,
       "bulk": false,
       "alsoIn": [],
-      "hot": 26
+      "hot": 25
     },
     {
       "id": "0pc1fhp",
@@ -5570,7 +6116,7 @@
       "estimate": false,
       "bulk": false,
       "alsoIn": [],
-      "hot": 20
+      "hot": 19
     },
     {
       "id": "08dd90l",
@@ -5591,7 +6137,7 @@
       "estimate": false,
       "bulk": false,
       "alsoIn": [],
-      "hot": 19
+      "hot": 18
     },
     {
       "id": "0u9uoea",
@@ -5612,7 +6158,7 @@
       "estimate": false,
       "bulk": false,
       "alsoIn": [],
-      "hot": 26
+      "hot": 25
     },
     {
       "id": "05xg4xj",
@@ -5633,7 +6179,7 @@
       "estimate": false,
       "bulk": false,
       "alsoIn": [],
-      "hot": 25
+      "hot": 24
     },
     {
       "id": "1f8l6j8",
@@ -5654,7 +6200,7 @@
       "estimate": false,
       "bulk": false,
       "alsoIn": [],
-      "hot": 26
+      "hot": 25
     },
     {
       "id": "0mv3i8m",
@@ -5675,7 +6221,7 @@
       "estimate": false,
       "bulk": false,
       "alsoIn": [],
-      "hot": 26
+      "hot": 25
     },
     {
       "id": "0whwopj",
@@ -5696,7 +6242,7 @@
       "estimate": false,
       "bulk": false,
       "alsoIn": [],
-      "hot": 26
+      "hot": 25
     },
     {
       "id": "1epgrwz",
@@ -5717,7 +6263,7 @@
       "estimate": false,
       "bulk": false,
       "alsoIn": [],
-      "hot": 26
+      "hot": 25
     },
     {
       "id": "0o1jvnp",
@@ -5780,7 +6326,7 @@
       "estimate": false,
       "bulk": false,
       "alsoIn": [],
-      "hot": 26
+      "hot": 25
     },
     {
       "id": "19isw9l",
@@ -5843,7 +6389,7 @@
       "estimate": false,
       "bulk": false,
       "alsoIn": [],
-      "hot": 32
+      "hot": 31
     },
     {
       "id": "0esuw10",
@@ -5864,7 +6410,7 @@
       "estimate": false,
       "bulk": false,
       "alsoIn": [],
-      "hot": 26
+      "hot": 25
     },
     {
       "id": "1g9fyg5",
@@ -5885,7 +6431,7 @@
       "estimate": false,
       "bulk": false,
       "alsoIn": [],
-      "hot": 31
+      "hot": 30
     },
     {
       "id": "1bca71r",
@@ -5906,7 +6452,7 @@
       "estimate": false,
       "bulk": false,
       "alsoIn": [],
-      "hot": 32
+      "hot": 31
     },
     {
       "id": "1bzgo20",
@@ -5927,7 +6473,7 @@
       "estimate": false,
       "bulk": false,
       "alsoIn": [],
-      "hot": 26
+      "hot": 25
     },
     {
       "id": "0n035z1",
@@ -5948,7 +6494,7 @@
       "estimate": false,
       "bulk": false,
       "alsoIn": [],
-      "hot": 26
+      "hot": 25
     },
     {
       "id": "11nsoxs",
@@ -5969,7 +6515,7 @@
       "estimate": false,
       "bulk": false,
       "alsoIn": [],
-      "hot": 32
+      "hot": 31
     },
     {
       "id": "0y1k6x1",
@@ -5990,7 +6536,7 @@
       "estimate": false,
       "bulk": false,
       "alsoIn": [],
-      "hot": 32
+      "hot": 31
     },
     {
       "id": "15or1eu",
@@ -6158,7 +6704,7 @@
       "estimate": false,
       "bulk": false,
       "alsoIn": [],
-      "hot": 19
+      "hot": 18
     },
     {
       "id": "0z7sip3",
@@ -6179,7 +6725,7 @@
       "estimate": false,
       "bulk": false,
       "alsoIn": [],
-      "hot": 18
+      "hot": 17
     },
     {
       "id": "0dxhswd",
@@ -6221,7 +6767,7 @@
       "estimate": false,
       "bulk": false,
       "alsoIn": [],
-      "hot": 19
+      "hot": 18
     },
     {
       "id": "1fwq3ve",
@@ -6242,7 +6788,7 @@
       "estimate": false,
       "bulk": false,
       "alsoIn": [],
-      "hot": 19
+      "hot": 18
     },
     {
       "id": "0go8uzs",
@@ -6389,7 +6935,7 @@
       "estimate": false,
       "bulk": false,
       "alsoIn": [],
-      "hot": 25
+      "hot": 24
     },
     {
       "id": "03lqu37",
@@ -6431,7 +6977,7 @@
       "estimate": false,
       "bulk": false,
       "alsoIn": [],
-      "hot": 24
+      "hot": 23
     },
     {
       "id": "0rz1tkj",
@@ -6452,7 +6998,7 @@
       "estimate": false,
       "bulk": false,
       "alsoIn": [],
-      "hot": 24
+      "hot": 23
     },
     {
       "id": "0w991d0",
@@ -6893,7 +7439,7 @@
       "estimate": false,
       "bulk": false,
       "alsoIn": [],
-      "hot": 37
+      "hot": 36
     },
     {
       "id": "08ecf5f",
@@ -7145,7 +7691,7 @@
       "estimate": false,
       "bulk": false,
       "alsoIn": [],
-      "hot": 18
+      "hot": 17
     },
     {
       "id": "1tmrw5s",
@@ -7187,7 +7733,7 @@
       "estimate": false,
       "bulk": false,
       "alsoIn": [],
-      "hot": 18
+      "hot": 17
     },
     {
       "id": "1xxxlfm",
@@ -7229,7 +7775,7 @@
       "estimate": false,
       "bulk": false,
       "alsoIn": [],
-      "hot": 18
+      "hot": 17
     },
     {
       "id": "13uxkti",
@@ -7250,7 +7796,7 @@
       "estimate": false,
       "bulk": false,
       "alsoIn": [],
-      "hot": 20
+      "hot": 19
     },
     {
       "id": "0618vy9",
@@ -7292,7 +7838,7 @@
       "estimate": false,
       "bulk": false,
       "alsoIn": [],
-      "hot": 22
+      "hot": 21
     },
     {
       "id": "1m9ephm",
@@ -7313,7 +7859,7 @@
       "estimate": false,
       "bulk": false,
       "alsoIn": [],
-      "hot": 24
+      "hot": 23
     },
     {
       "id": "103tuy0",
@@ -7355,7 +7901,7 @@
       "estimate": false,
       "bulk": false,
       "alsoIn": [],
-      "hot": 24
+      "hot": 23
     },
     {
       "id": "0dl7fab",
@@ -8849,48 +9395,6 @@
       "hot": 23
     },
     {
-      "id": "08zzuhb",
-      "title": "Centralize your dashboards in AWS Quick with agentic BI migration",
-      "url": "https://aws.amazon.com/blogs/machine-learning/centralize-your-dashboards-in-aws-quick-with-agentic-bi-migration",
-      "summary": "BI migration in AWS Quick rebuilds an existing Tableau or Power BI dashboard as an AWS Quick Sight analysis from a single conversation in Quick chat. Upload a file or pick one from a connected account, approve a migratio…",
-      "author": "Kevin Page",
-      "source": "AWS 机器学习",
-      "sourceId": "aws-ml",
-      "home": "https://aws.amazon.com/blogs/machine-learning/",
-      "weight": 1.4,
-      "lang": "en",
-      "category": "行业动态",
-      "dealType": null,
-      "publishedAt": "2026-12-23T16:21:50.000Z",
-      "publishedTs": 1798042910000,
-      "day": "2026-12-24",
-      "estimate": false,
-      "bulk": false,
-      "alsoIn": [],
-      "hot": 15
-    },
-    {
-      "id": "0ot87z9",
-      "title": "我们开始像 AI 聊天机器人那样说话？",
-      "url": "https://www.solidot.org/story?sid=86242",
-      "summary": "马普人类发展研究所的研究人员想知道 AI 聊天机器人偏好的语言是否已渗透到了人类的日常交流中。他们因此转向一个能提供大量口语趋势的媒介——播客。他们分析了 ChatGPT 最常用的词汇——包括 delve、boast、showcase 和 meticulous 等——在过去十年发布的、总时长 73.7 万小时的播客节目中的出现频率。他们发现，被早期 AI 模型过度使用的词汇，自 2022 年 11 月下旬 ChatGPT 问世后，在人类…",
-      "author": "",
-      "source": "Solidot",
-      "sourceId": "solidot",
-      "home": "https://www.solidot.org",
-      "weight": 1.4,
-      "lang": "zh",
-      "category": "模型发布",
-      "dealType": null,
-      "publishedAt": "2026-12-23T16:10:09.000Z",
-      "publishedTs": 1798042209000,
-      "day": "2026-12-24",
-      "estimate": false,
-      "bulk": false,
-      "alsoIn": [],
-      "hot": 21
-    },
-    {
       "id": "0gcv4df",
       "title": "Anthropic’s AI models could get better at evading oversight, safety researchers warn",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards",
@@ -8973,27 +9477,6 @@
       "bulk": false,
       "alsoIn": [],
       "hot": 17
-    },
-    {
-      "id": "0nz9ewc",
-      "title": "循环神经网络又要回来了",
-      "url": "https://www.solidot.org/story?sid=86241",
-      "summary": "2017 年一篇关于 Transformer 架构的论文彻底改变了 AI 行业。Transformer 是语言模型的核心，ChatGPT 中的 T 指的就是 Transformer。在 Transformer 前处理文本等数据序列的标准方法是循环机制。Transformer 论文认为可以完全摒弃循环。但最近令人惊讶的事情是循环又要回来了。在循环神经网络中，系统会逐个处理数据。每处理一个都会更新自身内部状态，利用该状态指导后续响应；在生成…",
-      "author": "",
-      "source": "Solidot",
-      "sourceId": "solidot",
-      "home": "https://www.solidot.org",
-      "weight": 1.4,
-      "lang": "zh",
-      "category": "研究前沿",
-      "dealType": null,
-      "publishedAt": "2026-12-23T15:16:11.000Z",
-      "publishedTs": 1798038971000,
-      "day": "2026-12-23",
-      "estimate": false,
-      "bulk": false,
-      "alsoIn": [],
-      "hot": 15
     },
     {
       "id": "0mo2rob",
@@ -9245,7 +9728,7 @@
       "estimate": false,
       "bulk": false,
       "alsoIn": [],
-      "hot": 17
+      "hot": 16
     },
     {
       "id": "19alx1e",
@@ -9266,7 +9749,7 @@
       "estimate": false,
       "bulk": false,
       "alsoIn": [],
-      "hot": 23
+      "hot": 22
     },
     {
       "id": "114astm",
@@ -9308,7 +9791,7 @@
       "estimate": false,
       "bulk": false,
       "alsoIn": [],
-      "hot": 23
+      "hot": 22
     },
     {
       "id": "0xpbqi3",
@@ -9329,7 +9812,7 @@
       "estimate": false,
       "bulk": false,
       "alsoIn": [],
-      "hot": 23
+      "hot": 22
     },
     {
       "id": "09sjlxa",
@@ -9350,7 +9833,7 @@
       "estimate": false,
       "bulk": false,
       "alsoIn": [],
-      "hot": 17
+      "hot": 16
     },
     {
       "id": "1c7ldof",
@@ -9413,7 +9896,7 @@
       "estimate": false,
       "bulk": false,
       "alsoIn": [],
-      "hot": 23
+      "hot": 22
     },
     {
       "id": "1i6xoaj",
@@ -9434,7 +9917,7 @@
       "estimate": false,
       "bulk": false,
       "alsoIn": [],
-      "hot": 17
+      "hot": 16
     },
     {
       "id": "09vqdp0",
@@ -9455,7 +9938,7 @@
       "estimate": false,
       "bulk": false,
       "alsoIn": [],
-      "hot": 23
+      "hot": 22
     },
     {
       "id": "02hgeee",
@@ -10088,27 +10571,6 @@
       "hot": 35
     },
     {
-      "id": "1r6lwax",
-      "title": "Zuora closes the agent optimization loop: Turning production traces for agentic RL with Amazon Bedrock AgentCore and Amazon SageMaker AI",
-      "url": "https://aws.amazon.com/blogs/machine-learning/zuora-closes-the-agent-optimization-loop-turning-production-traces-for-agentic-rl-with-amazon-bedrock-agentcore-and-amazon-sagemaker-ai",
-      "summary": "Zuora moved its on-call incident-triage agent from Claude Sonnet 4.5 to the open-weight Qwen3.6-27B model using only production traces. With Amazon Bedrock AgentCore optimization and Amazon SageMaker AI multi-turn reinfo…",
-      "author": "Youzhi Luo",
-      "source": "AWS 机器学习",
-      "sourceId": "aws-ml",
-      "home": "https://aws.amazon.com/blogs/machine-learning/",
-      "weight": 1.4,
-      "lang": "en",
-      "category": "产品动态",
-      "dealType": null,
-      "publishedAt": "2026-12-22T23:26:22.000Z",
-      "publishedTs": 1797981982000,
-      "day": "2026-12-23",
-      "estimate": false,
-      "bulk": false,
-      "alsoIn": [],
-      "hot": 14
-    },
-    {
       "id": "1wl5wei",
       "title": "iPhone 修图“有迹可循”：苹果 iOS 27.3 相册为 AI 照片加上“数字签名”",
       "url": "https://www.ithome.com/1/046/014.htm",
@@ -10214,27 +10676,6 @@
       "hot": 23
     },
     {
-      "id": "1i46w0l",
-      "title": "From keywords to intent: How Nice One built AI-powered Arabic product search on Amazon Bedrock",
-      "url": "https://aws.amazon.com/blogs/machine-learning/from-keywords-to-intent-how-nice-one-built-ai-powered-arabic-product-search-on-amazon-bedrock",
-      "summary": "Nice One, a leading beauty and personal care ecommerce platform in Saudi Arabia, replaced keyword search with AI-powered semantic search on Amazon Bedrock and Amazon OpenSearch Service. See how the team built intent-awar…",
-      "author": "Leen Alattas",
-      "source": "AWS 机器学习",
-      "sourceId": "aws-ml",
-      "home": "https://aws.amazon.com/blogs/machine-learning/",
-      "weight": 1.4,
-      "lang": "en",
-      "category": "行业动态",
-      "dealType": null,
-      "publishedAt": "2026-12-22T23:03:22.000Z",
-      "publishedTs": 1797980602000,
-      "day": "2026-12-23",
-      "estimate": false,
-      "bulk": false,
-      "alsoIn": [],
-      "hot": 14
-    },
-    {
       "id": "17683tz",
       "title": "Grammarly settles lawsuit from authors over its AI ‘expert review’ feature",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement",
@@ -10277,27 +10718,6 @@
       "hot": 16
     },
     {
-      "id": "0dwigey",
-      "title": "Author Dogwood policies in your coding agent for Amazon Bedrock AgentCore",
-      "url": "https://aws.amazon.com/blogs/machine-learning/author-dogwood-policies-in-your-coding-agent-for-amazon-bedrock-agentcore",
-      "summary": "The writing-agentcore-policy skill turns natural language policy rules into validated Dogwood policies for Amazon Bedrock AgentCore, right inside your coding agent. This post shows how the skill translates a bank's polic…",
-      "author": "Rui Dong",
-      "source": "AWS 机器学习",
-      "sourceId": "aws-ml",
-      "home": "https://aws.amazon.com/blogs/machine-learning/",
-      "weight": 1.4,
-      "lang": "en",
-      "category": "产品动态",
-      "dealType": null,
-      "publishedAt": "2026-12-22T21:40:14.000Z",
-      "publishedTs": 1797975614000,
-      "day": "2026-12-23",
-      "estimate": false,
-      "bulk": false,
-      "alsoIn": [],
-      "hot": 14
-    },
-    {
       "id": "1ksqzk1",
       "title": "Friend’s AI pendant now does errands — for a whopping $999 a month",
       "url": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month",
@@ -10338,48 +10758,6 @@
       "bulk": false,
       "alsoIn": [],
       "hot": 18
-    },
-    {
-      "id": "1xk2d2i",
-      "title": "How SAP post-trained Amazon Nova for ABAP and proprietary enterprise code with Amazon Nova Forge",
-      "url": "https://aws.amazon.com/blogs/machine-learning/how-sap-post-trained-amazon-nova-for-abap-and-proprietary-enterprise-code-with-amazon-nova-forge",
-      "summary": "Code LLMs do well on languages common in public data and poorly on those that aren't. This post covers a joint AWS and SAP engagement that post-trained Amazon Nova 2 Lite for ABAP and the SAP Ariba codebase using a two-s…",
-      "author": "Bingchen Liu",
-      "source": "AWS 机器学习",
-      "sourceId": "aws-ml",
-      "home": "https://aws.amazon.com/blogs/machine-learning/",
-      "weight": 1.4,
-      "lang": "en",
-      "category": "行业动态",
-      "dealType": null,
-      "publishedAt": "2026-12-22T19:42:53.000Z",
-      "publishedTs": 1797968573000,
-      "day": "2026-12-23",
-      "estimate": false,
-      "bulk": false,
-      "alsoIn": [],
-      "hot": 14
-    },
-    {
-      "id": "1mcrnmq",
-      "title": "Build agentic workflows for in-house legal teams with AWS Quick and Harvey",
-      "url": "https://aws.amazon.com/blogs/machine-learning/build-agentic-workflows-for-in-house-legal-teams-with-aws-quick-and-harvey",
-      "summary": "Learn how in-house legal teams can use the Harvey Legal AI connector in AWS Quick to get cited responses from Harvey Vaults and research knowledge sources, and combine them with business data. We walk through two agentic…",
-      "author": "Emily Brodman",
-      "source": "AWS 机器学习",
-      "sourceId": "aws-ml",
-      "home": "https://aws.amazon.com/blogs/machine-learning/",
-      "weight": 1.4,
-      "lang": "en",
-      "category": "行业动态",
-      "dealType": null,
-      "publishedAt": "2026-12-22T19:38:45.000Z",
-      "publishedTs": 1797968325000,
-      "day": "2026-12-23",
-      "estimate": false,
-      "bulk": false,
-      "alsoIn": [],
-      "hot": 14
     },
     {
       "id": "1wh4tay",
@@ -10464,27 +10842,6 @@
       "bulk": false,
       "alsoIn": [],
       "hot": 25
-    },
-    {
-      "id": "0sgcq47",
-      "title": "Introducing migrating-evaluators-to-agentcore skill: Automated migration of custom evaluators to Amazon Bedrock AgentCore",
-      "url": "https://aws.amazon.com/blogs/machine-learning/introducing-migrating-evaluators-to-agentcore-skill-automated-migration-of-custom-evaluators-to-amazon-bedrock-agentcore",
-      "summary": "The migrating-evaluators-to-agentcore skill in Agent Toolkit for AWS migrates your existing custom evaluators to Amazon Bedrock AgentCore Evaluations. It maps each evaluator to a deployment path, generates handlers, pack…",
-      "author": "Darren Wang",
-      "source": "AWS 机器学习",
-      "sourceId": "aws-ml",
-      "home": "https://aws.amazon.com/blogs/machine-learning/",
-      "weight": 1.4,
-      "lang": "en",
-      "category": "产品动态",
-      "dealType": null,
-      "publishedAt": "2026-12-22T16:48:34.000Z",
-      "publishedTs": 1797958114000,
-      "day": "2026-12-23",
-      "estimate": false,
-      "bulk": false,
-      "alsoIn": [],
-      "hot": 14
     },
     {
       "id": "1spp1p2",
@@ -11072,7 +11429,7 @@
       "estimate": false,
       "bulk": false,
       "alsoIn": [],
-      "hot": 23
+      "hot": 22
     },
     {
       "id": "1py92zi",
@@ -11114,7 +11471,7 @@
       "estimate": false,
       "bulk": false,
       "alsoIn": [],
-      "hot": 23
+      "hot": 22
     },
     {
       "id": "09vaw1t",
@@ -11894,27 +12251,6 @@
       "hot": 18
     },
     {
-      "id": "1m3l69c",
-      "title": "Calibrate LLM judges with human experts using dataset generation in Amazon Bedrock AgentCore evaluation",
-      "url": "https://aws.amazon.com/blogs/machine-learning/calibrate-llm-judges-with-human-experts-using-dataset-generation-in-amazon-bedrock-agentcore-evaluation",
-      "summary": "Align an LLM-as-a-judge evaluator with human expert ratings using dataset generation in Amazon Bedrock AgentCore. Build a calibration set from stored sessions, capture SME ground truth and scores, compare candidate judge…",
-      "author": "Aman Arora",
-      "source": "AWS 机器学习",
-      "sourceId": "aws-ml",
-      "home": "https://aws.amazon.com/blogs/machine-learning/",
-      "weight": 1.4,
-      "lang": "en",
-      "category": "行业动态",
-      "dealType": null,
-      "publishedAt": "2026-12-21T21:20:55.000Z",
-      "publishedTs": 1797888055000,
-      "day": "2026-12-22",
-      "estimate": false,
-      "bulk": false,
-      "alsoIn": [],
-      "hot": 14
-    },
-    {
       "id": "0hlvu5z",
       "title": "Anthropic launches Claude Opus 5.6 and Sonnet 5.6 with improved computer use and spatial reasoning",
       "url": "https://the-decoder.com/anthropic-launches-claude-opus-5-6-and-sonnet-5-6-with-improved-computer-use-and-spatial-reasoning",
@@ -11957,27 +12293,6 @@
       "hot": 18
     },
     {
-      "id": "1bnngux",
-      "title": "Legacy ETL migration with SnapLogic and Amazon Bedrock AgentCore",
-      "url": "https://aws.amazon.com/blogs/machine-learning/legacy-etl-migration-with-snaplogic-and-amazon-bedrock-agentcore",
-      "summary": "SnapLogic built SLIM (SnapLogic Intelligent Modernizer), an AI-powered ETL and legacy-migration tool on Amazon Bedrock AgentCore that automates the full five-phase migration lifecycle. Learn how a managed agent runtime l…",
-      "author": "Arnab Sinha",
-      "source": "AWS 机器学习",
-      "sourceId": "aws-ml",
-      "home": "https://aws.amazon.com/blogs/machine-learning/",
-      "weight": 1.4,
-      "lang": "en",
-      "category": "产品动态",
-      "dealType": null,
-      "publishedAt": "2026-12-21T19:48:44.000Z",
-      "publishedTs": 1797882524000,
-      "day": "2026-12-22",
-      "estimate": false,
-      "bulk": false,
-      "alsoIn": [],
-      "hot": 14
-    },
-    {
       "id": "1056j38",
       "title": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
       "url": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills",
@@ -11997,48 +12312,6 @@
       "bulk": false,
       "alsoIn": [],
       "hot": 18
-    },
-    {
-      "id": "0k2cf5z",
-      "title": "Introducing EFAv5: Nearly a decade of engineering on AWS Nitro",
-      "url": "https://aws.amazon.com/blogs/machine-learning/introducing-efav5-nearly-a-decade-of-engineering-in-the-making",
-      "summary": "EFAv5 is the fifth generation of the AWS Elastic Fabric Adapter, built on the AWS Nitro System and available on Amazon EC2 P7n UltraServers along with Trn3SR, Trn4, and C9gn instances. It delivers up to a 10x message rat…",
-      "author": "Brian Barrett",
-      "source": "AWS 机器学习",
-      "sourceId": "aws-ml",
-      "home": "https://aws.amazon.com/blogs/machine-learning/",
-      "weight": 1.4,
-      "lang": "en",
-      "category": "行业动态",
-      "dealType": null,
-      "publishedAt": "2026-12-21T19:01:49.000Z",
-      "publishedTs": 1797879709000,
-      "day": "2026-12-22",
-      "estimate": false,
-      "bulk": false,
-      "alsoIn": [],
-      "hot": 14
-    },
-    {
-      "id": "0wjrh5f",
-      "title": "Encoding AI-discovered document linkage rules with Amazon Bedrock and Amazon Redshift",
-      "url": "https://aws.amazon.com/blogs/machine-learning/encoding-ai-discovered-document-linkage-rules-with-amazon-bedrock-and-amazon-redshift",
-      "summary": "To defend every financial transaction during an audit, businesses must link documents that share no common identifier. This post shows a pattern that uses generative AI once to discover linkage rules from sample document…",
-      "author": "Animesh Gupta",
-      "source": "AWS 机器学习",
-      "sourceId": "aws-ml",
-      "home": "https://aws.amazon.com/blogs/machine-learning/",
-      "weight": 1.4,
-      "lang": "en",
-      "category": "行业动态",
-      "dealType": null,
-      "publishedAt": "2026-12-21T19:00:09.000Z",
-      "publishedTs": 1797879609000,
-      "day": "2026-12-22",
-      "estimate": false,
-      "bulk": false,
-      "alsoIn": [],
-      "hot": 14
     },
     {
       "id": "01wiodo",
@@ -12062,27 +12335,6 @@
       "hot": 16
     },
     {
-      "id": "1bxh12i",
-      "title": "Cyber security LLM training and long-context inference at TrendAI",
-      "url": "https://aws.amazon.com/blogs/machine-learning/cyber-security-llm-training-and-long-context-inference-at-trendai",
-      "summary": "Learn how TrendAI and the AWS Forward Deployed Engineering improved reasoning quality and long-context inference efficiency for a production cyber security LLM, cutting P95 latency in us-east-1 from 214 seconds to 25 sec…",
-      "author": "Greta Pan",
-      "source": "AWS 机器学习",
-      "sourceId": "aws-ml",
-      "home": "https://aws.amazon.com/blogs/machine-learning/",
-      "weight": 1.4,
-      "lang": "en",
-      "category": "行业动态",
-      "dealType": null,
-      "publishedAt": "2026-12-21T18:57:41.000Z",
-      "publishedTs": 1797879461000,
-      "day": "2026-12-22",
-      "estimate": false,
-      "bulk": false,
-      "alsoIn": [],
-      "hot": 14
-    },
-    {
       "id": "16yvfog",
       "title": "OpenAI's GPT-Ada solves a research problem that stumped an expert for years",
       "url": "https://the-decoder.com/openais-gpt-ada-solves-a-research-problem-that-stumped-an-expert-for-years",
@@ -12102,27 +12354,6 @@
       "bulk": false,
       "alsoIn": [],
       "hot": 16
-    },
-    {
-      "id": "11roilo",
-      "title": "Open source local AI for text, speech, and LLMs with memory on macOS",
-      "url": "https://aws.amazon.com/blogs/machine-learning/open-source-local-ai-for-text-speech-and-llms-with-memory-on-macos",
-      "summary": "cross-app-local-ai is an open source native macOS app that brings text generation, speech-to-text, and text-to-speech to any application through a single hotkey. All three AI capabilities can run entirely on-device, with…",
-      "author": "Joseph Cottingham",
-      "source": "AWS 机器学习",
-      "sourceId": "aws-ml",
-      "home": "https://aws.amazon.com/blogs/machine-learning/",
-      "weight": 1.4,
-      "lang": "en",
-      "category": "产品动态",
-      "dealType": null,
-      "publishedAt": "2026-12-21T18:55:13.000Z",
-      "publishedTs": 1797879313000,
-      "day": "2026-12-22",
-      "estimate": false,
-      "bulk": false,
-      "alsoIn": [],
-      "hot": 14
     },
     {
       "id": "0ny1tm3",
@@ -12671,27 +12902,6 @@
       "hot": 22
     },
     {
-      "id": "1in0p0g",
-      "title": "Prime Intellect Releases INTELLECT-4, a 284B Open-Weight Agent Model",
-      "url": "https://www.marktechpost.com/2026/12/20/prime-intellect-intellect-4-release",
-      "summary": "Prime Intellect has released INTELLECT-4, a 284B open-weight MoE trained natively as a recursive language model. It leads 6 open models on APEX-Agents 1.1 but trails Inkling 2 Small on DeepSWE. The post Prime Intellect R…",
-      "author": "Asif Razzaq",
-      "source": "MarkTechPost",
-      "sourceId": "marktechpost",
-      "home": "https://www.marktechpost.com",
-      "weight": 1.4,
-      "lang": "en",
-      "category": "产品动态",
-      "dealType": null,
-      "publishedAt": "2026-12-21T04:24:45.000Z",
-      "publishedTs": 1797827085000,
-      "day": "2026-12-21",
-      "estimate": false,
-      "bulk": false,
-      "alsoIn": [],
-      "hot": 14
-    },
-    {
       "id": "1sn9gc1",
       "title": "两款 PS1 老游戏悄然现身 Steam：原开发商不见踪影，玩家质疑有人用 AI 重编译制作",
       "url": "https://www.ithome.com/1/044/985.htm",
@@ -13217,27 +13427,6 @@
       "hot": 16
     },
     {
-      "id": "09l0dkd",
-      "title": "Best AI Agent Frameworks in 2026: LangGraph, OpenAI Agents SDK, Pydantic AI, Mastra",
-      "url": "https://www.marktechpost.com/2026/12/20/best-ai-agent-frameworks",
-      "summary": "Key Takeaways LangGraph (1.3.5, MIT) is the most mature option for durable, checkpointed, human-in-the-loop graphs. OpenAI Agents SDK (0.28.0, MIT) is the leanest multi-agent loop, now with sandbox agents in Python and T…",
-      "author": "Michal Sutter",
-      "source": "MarkTechPost",
-      "sourceId": "marktechpost",
-      "home": "https://www.marktechpost.com",
-      "weight": 1.4,
-      "lang": "en",
-      "category": "产品动态",
-      "dealType": null,
-      "publishedAt": "2026-12-20T15:20:41.000Z",
-      "publishedTs": 1797780041000,
-      "day": "2026-12-20",
-      "estimate": false,
-      "bulk": false,
-      "alsoIn": [],
-      "hot": 14
-    },
-    {
       "id": "0yv8dk4",
       "title": "Anthropic 宣布限制 AI 研究后，英伟达官号发文称“试图限制研究让我们感到困惑”",
       "url": "https://www.ithome.com/1/044/836.htm",
@@ -13742,27 +13931,6 @@
       "hot": 22
     },
     {
-      "id": "1qxu9vj",
-      "title": "Google Research Unveils Model Specializer for Agentic LLM Fine-Tuning",
-      "url": "https://www.marktechpost.com/2026/12/19/oogle-research-model-specializer-agentic-llm-fine-tuning",
-      "summary": "Google Research's Model Specializer is an experimental agent system for LLM fine-tuning. It routes between SFT and prompt optimization, audits every metric, and improved held-out performance in 76% of simulated runs. The…",
-      "author": "Michal Sutter",
-      "source": "MarkTechPost",
-      "sourceId": "marktechpost",
-      "home": "https://www.marktechpost.com",
-      "weight": 1.4,
-      "lang": "en",
-      "category": "产品动态",
-      "dealType": null,
-      "publishedAt": "2026-12-20T06:17:58.000Z",
-      "publishedTs": 1797747478000,
-      "day": "2026-12-20",
-      "estimate": false,
-      "bulk": false,
-      "alsoIn": [],
-      "hot": 14
-    },
-    {
       "id": "1prfuea",
       "title": "赛迪顾问：中国 AI 核心产业规模将达 2.1 万亿元",
       "url": "https://www.ithome.com/1/044/694.htm",
@@ -14141,27 +14309,6 @@
       "hot": 18
     },
     {
-      "id": "0v57ltj",
-      "title": "Mixture of Experts Explained: Why a 1.1T Model Only Uses 55B Parameters",
-      "url": "https://www.marktechpost.com/2026/12/19/mixture-of-experts-explained",
-      "summary": "A complete guide to mixture of experts (MoE). Learn how routers, shared experts and load balancing let Amazon Ergo run 55B of its 1.1T parameters per token, and why memory still scales with the full model. The post Mixtu…",
-      "author": "Asif Razzaq",
-      "source": "MarkTechPost",
-      "sourceId": "marktechpost",
-      "home": "https://www.marktechpost.com",
-      "weight": 1.4,
-      "lang": "en",
-      "category": "模型发布",
-      "dealType": null,
-      "publishedAt": "2026-12-19T19:11:05.000Z",
-      "publishedTs": 1797707465000,
-      "day": "2026-12-20",
-      "estimate": false,
-      "bulk": false,
-      "alsoIn": [],
-      "hot": 14
-    },
-    {
       "id": "0cdm4ad",
       "title": "OpenAI's AI agents took on more research decisions while humans lost track",
       "url": "https://the-decoder.com/openais-ai-agents-took-on-more-research-decisions-while-humans-lost-track",
@@ -14181,27 +14328,6 @@
       "bulk": false,
       "alsoIn": [],
       "hot": 16
-    },
-    {
-      "id": "15h0ybi",
-      "title": "Inworld AI Releases Realtime STT-1.5: 58 ms Speech-to-Text at $0.10 an Hour",
-      "url": "https://www.marktechpost.com/2026/12/19/inworld-realtime-stt-1-5-speech-to-text",
-      "summary": "Inworld AI released Realtime STT-1.5, a streaming speech-to-text model for voice agents. It cuts conversational English errors 34%, adds SAVA turn detection, and costs $0.10 per audio hour on every plan. The post Inworld…",
-      "author": "Asif Razzaq",
-      "source": "MarkTechPost",
-      "sourceId": "marktechpost",
-      "home": "https://www.marktechpost.com",
-      "weight": 1.4,
-      "lang": "en",
-      "category": "行业动态",
-      "dealType": null,
-      "publishedAt": "2026-12-19T18:34:00.000Z",
-      "publishedTs": 1797705240000,
-      "day": "2026-12-20",
-      "estimate": false,
-      "bulk": false,
-      "alsoIn": [],
-      "hot": 14
     },
     {
       "id": "14j18dx",
@@ -52695,132 +52821,6 @@
       "bulk": false,
       "alsoIn": [],
       "hot": 22
-    },
-    {
-      "id": "0wf0rym",
-      "title": "Stellantis 获新型电动拖车专利，利用 AI 助力让普通小车也能拖挂房车",
-      "url": "https://www.ithome.com/1/027/332.htm",
-      "summary": "IT之家 11 月 15 日消息，据外媒 electrek 报道，Stellantis 近期获得了一项颇具创意的电动拖车装置专利，计划通过搭载电机、电池及 AI 辅助控制系统的电动拖车底盘，让几乎任何车型都具备拖挂能力。 据报道，这项专利最初于 2023 年提交，Stellantis 已于 2026 年 11 月 3 日正式获得美国专利号 US 12779916。专利主要描述了一种电动拖车装置，可以通过自身的球头挂钩或第五轮牵引盘承担拖…",
-      "author": "",
-      "source": "IT之家",
-      "sourceId": "ithome",
-      "home": "https://www.ithome.com",
-      "weight": 1.6,
-      "lang": "zh",
-      "category": "行业动态",
-      "dealType": null,
-      "publishedAt": "2026-11-15T06:50:54.000Z",
-      "publishedTs": 1794725454000,
-      "day": "2026-11-15",
-      "estimate": false,
-      "bulk": false,
-      "alsoIn": [],
-      "hot": 16
-    },
-    {
-      "id": "06eriyg",
-      "title": "GDC 调查：40% 游戏产业从业者在使用 AI，55% 对其持批评态度",
-      "url": "https://www.ithome.com/1/027/323.htm",
-      "summary": "IT之家 11 月 15 日消息，游戏开发者大会（GDC）近日发布《游戏行业现状：2026 年 11 月》，对 2600 多名游戏产业从业者进行调查，其中 40% 受访者表示，他们会在工作中使用生成式 AI。 据介绍，在使用 AI 的受访者中，57% 称他们每天都会使用相关工具。但问题在于，游戏行业人士对 AI 的态度都比较谨慎。55% 受访者认为，生成式 AI 对游戏行业产生了负面影响，另有 35% 认为喜忧参半，只有 8% 的受访者…",
-      "author": "",
-      "source": "IT之家",
-      "sourceId": "ithome",
-      "home": "https://www.ithome.com",
-      "weight": 1.6,
-      "lang": "zh",
-      "category": "开源工具",
-      "dealType": null,
-      "publishedAt": "2026-11-15T06:28:57.000Z",
-      "publishedTs": 1794724137000,
-      "day": "2026-11-15",
-      "estimate": false,
-      "bulk": false,
-      "alsoIn": [],
-      "hot": 22
-    },
-    {
-      "id": "131keql",
-      "title": "中科曙光万伟：高速互连是破解算力集群规模瓶颈的关键",
-      "url": "https://www.ithome.com/1/027/320.htm",
-      "summary": "IT之家 11 月 15 日消息，据界面新闻报道，11 月 15 日，在第八届中国超级算力大会（ChinaSC 2026）暨中国智能计算产业联盟理事会年会上，中科曙光高速网络互联产品部总工程师万伟提出高速互连是算力基础设施实现规模扩展的关键，需要通过系统级创新，让更大规模的计算资源高效协作。 万伟表示，中科曙光自研的 scaleFabric 高速网络将组网架构与通信优化相结合，减少计算资源之间的通信等待，并通过故障快速恢复降低网络异常对…",
-      "author": "",
-      "source": "IT之家",
-      "sourceId": "ithome",
-      "home": "https://www.ithome.com",
-      "weight": 1.6,
-      "lang": "zh",
-      "category": "行业动态",
-      "dealType": null,
-      "publishedAt": "2026-11-15T06:17:25.000Z",
-      "publishedTs": 1794723445000,
-      "day": "2026-11-15",
-      "estimate": false,
-      "bulk": false,
-      "alsoIn": [],
-      "hot": 16
-    },
-    {
-      "id": "110o0ci",
-      "title": "韩国税务师考试榜一考生自首，承认用微型摄像头与 AI 作弊",
-      "url": "https://www.ithome.com/1/027/303.htm",
-      "summary": "IT之家 11 月 15 日消息，据韩媒 Etnews 今天报道，韩国 2026 年税务师资格考试的榜一考生承认，他使用了微型摄像头和生成式人工智能作弊。 据报道，第 63 届税务师考试第一名考生 A 某近日接受一名律师采访时，承认自己的作弊行为。 A 某表示，他在考试中利用微型摄像头拍摄考试题目，再将照片发给 AI 查看答案。他声称自己在今年 4 月、7 月举行的第一轮、第二轮考试中都实施了作弊行为。 A 某在节目中说道：“我已经将自…",
-      "author": "",
-      "source": "IT之家",
-      "sourceId": "ithome",
-      "home": "https://www.ithome.com",
-      "weight": 1.6,
-      "lang": "zh",
-      "category": "行业动态",
-      "dealType": null,
-      "publishedAt": "2026-11-15T04:35:42.000Z",
-      "publishedTs": 1794717342000,
-      "day": "2026-11-15",
-      "estimate": false,
-      "bulk": false,
-      "alsoIn": [],
-      "hot": 16
-    },
-    {
-      "id": "0i9f7ad",
-      "title": "苹果智能家庭中枢 HomeView 首批评测出炉：Siri AI 问题频出，隐私问题引担忧",
-      "url": "https://www.ithome.com/1/027/294.htm",
-      "summary": "IT之家 11 月 15 日消息，苹果首款智能家庭中枢 HomeView 已经于 11 月 13 日在海外上市，配备 7 英寸 Liquid Retina 显示屏、A18 芯片、人脸识别功能，但外界期待已久的 Siri AI 仍处于测试阶段，如今出炉的首批媒体评测、用户体验说明，苹果还有大量工作没有完成。 NBC 首席科技分析师 Joanna Stern 表示，这款设备的 Siri AI 体验并不算优秀，例如当你说嘿 Siri 时，房间…",
-      "author": "",
-      "source": "IT之家",
-      "sourceId": "ithome",
-      "home": "https://www.ithome.com",
-      "weight": 1.6,
-      "lang": "zh",
-      "category": "研究前沿",
-      "dealType": null,
-      "publishedAt": "2026-11-15T03:31:34.000Z",
-      "publishedTs": 1794713494000,
-      "day": "2026-11-15",
-      "estimate": false,
-      "bulk": false,
-      "alsoIn": [],
-      "hot": 16
-    },
-    {
-      "id": "1cx9kw3",
-      "title": "华为麒麟 9050 系列芯片新一代巴龙 AI Modem 情报公开：首创融合通信架构、业界首发四卡三待",
-      "url": "https://www.ithome.com/1/027/292.htm",
-      "summary": "IT之家 11 月 15 日消息，华为官方今日继续揭秘首款「逻辑折叠」技术 τ 芯片 —— 麒麟 9050 系列更多配置信息，今日最新公开了新一代巴龙 AI Modem 的情报。 据介绍，新一代巴龙 AI Modem 首创融合通信架构，含 Modem AI 通信架构、多系统协同架构和星地一体融合架构，支持智能选网、地铁模式和极速回网功能，宣称对比 A 手机 18 Pro Max 火车游戏卡顿降低 48%、演唱会传图耗时降低 46%、地铁…",
-      "author": "",
-      "source": "IT之家",
-      "sourceId": "ithome",
-      "home": "https://www.ithome.com",
-      "weight": 1.6,
-      "lang": "zh",
-      "category": "行业动态",
-      "dealType": null,
-      "publishedAt": "2026-11-15T03:25:16.000Z",
-      "publishedTs": 1794713116000,
-      "day": "2026-11-15",
-      "estimate": false,
-      "bulk": false,
-      "alsoIn": [],
-      "hot": 16
     }
   ]
 }
